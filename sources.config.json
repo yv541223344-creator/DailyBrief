@@ -137,7 +137,13 @@
       "zh",
       "en"
     ],
-    "keywords": ["LLM", "agent", "RAG", "reasoning", "coding"],
+    "keywords": [
+      "LLM",
+      "agent",
+      "RAG",
+      "reasoning",
+      "coding"
+    ],
     "notes": "Daily trending papers from HuggingFace. Set keywords to filter; empty array or omit for all papers."
   },
   {
@@ -672,5 +678,33 @@
     "locales": [
       "zh"
     ]
+  },
+  {
+    "id": "zaobao-cn",
+    "name": "联合早报·中港台即时",
+    "type": "rss",
+    "url": "https://plink.anyfeeder.com/zaobao/realtime/china",
+    "category": "politics",
+    "subcategory": "world",
+    "enabled": true,
+    "lang": "zh",
+    "locales": [
+      "zh"
+    ],
+    "notes": "中文即时新闻，补充境内与中港台视角"
+  },
+  {
+    "id": "36kr-flashes",
+    "name": "36氪快讯",
+    "type": "rss",
+    "url": "https://rsshub.rssforever.com/36kr/newsflashes",
+    "category": "finance",
+    "subcategory": "news",
+    "enabled": true,
+    "lang": "zh",
+    "locales": [
+      "zh"
+    ],
+    "notes": "国内商业/科技财经快讯（RSSHub 公共实例）"
   }
 ]
