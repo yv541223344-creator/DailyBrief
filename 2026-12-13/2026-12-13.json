@@ -1,149 +1,149 @@
 {
-  "hero_headline": "GPT-6.3 Astra发布，成本降三倍，AI竞赛升级",
-  "daily_overview": "OpenAI发布GPT-6.3 Astra旗舰模型，主打高难度任务，单任务成本降低约三倍，并强化音视频与3D渲染能力，标志大模型竞争进入性价比新阶段。财经领域，沙特Kingdom Holding拟以38亿美元收购利雅得银行股权，阿斯利康接近以百亿美元收购罕见病生物技术公司Rhythm，同时红海油轮遇袭与美伊和谈预期交织，油价跌至八月来低点。时政方面，塞尔维亚炸药厂连环爆炸致至少11死、逾1600人伤，当局宣布紧急状态；G20峰会即将在迈阿密举行，普京将以视频方式参会，乌克兰领导人被边缘化，地缘格局持续调整。",
+  "hero_headline": "OpenAI发布GPT-6.3 Astra，成本降至三分之一",
+  "daily_overview": "今日科技主线由OpenAI主导：新一代旗舰模型GPT-6.3 Astra发布，单任务成本降至此前三分之一，并带来原生音视频与持久模式；配套的GPT-6 Cyber助力Mozilla在三周内发现146个Firefox漏洞。开源侧，Zed的GPU加速Rust UI框架与上下文压缩插件受到关注。财经方面，阿斯利康接近以100亿美元收购罕见病生物技术公司Rhythm，王兴、黄峥相继减持理想与拼多多股份，欧洲电力市场剧烈波动。时政焦点集中在塞尔维亚武器工厂爆炸致11人死亡、印度议会扩容法案通过，以及DeepSeek冲刺科创板、估值目标2500亿美元。",
   "tech_briefs": [
     {
       "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI News",
-      "summary": "OpenAI推出新一代旗舰模型GPT-6.3 Astra，定位处理最困难任务，据多家报道其单任务成本较前代降低约三倍，并原生支持音频、视频与持久模式，3D渲染能力显著提升。（多家报道）",
+      "summary": "OpenAI推出新一代旗舰模型GPT-6.3 Astra，定位处理最困难任务，据多方报道单任务成本约为此前三分之一，并支持原生音视频与持久模式。（多家报道）",
       "importance": 10
     },
     {
-      "title": "context-mode：为编码智能体压缩上下文",
-      "url": "https://github.com/mksglu/context-mode",
-      "source": "GitHub Trending",
-      "summary": "该开源插件将工具输出移出编码智能体的上下文窗口，通过沙箱与SQLite FTS5搜索按需检索，声称可减少99%的上下文字节，兼容Claude Code、Codex、Gemini等主流智能体，解决长会话中上下文膨胀与成本问题。",
-      "importance": 7
-    },
-    {
-      "title": "Mozilla借GPT-6 Cyber三周发现146个Firefox漏洞",
+      "title": "GPT-6 Cyber助Mozilla三周发现146个Firefox漏洞",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "source": "OpenAI News",
-      "summary": "Mozilla使用GPT-6 Cyber进行约三周安全测试，在Firefox中发现146个漏洞，工程师对发现结果进行评估并审核修复后再推送给用户，显示AI在漏洞挖掘中的实际生产力。",
+      "summary": "Mozilla使用GPT-6 Cyber进行约三周测试，报告发现146个Firefox漏洞，工程团队在修复上线前对结果逐一评估复核。",
       "importance": 8
     },
     {
-      "title": "DeepMind推出CANOS工具缓解电网拥堵",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "DeepMind Blog",
-      "summary": "DeepMind发布CANOS-PST与CANOS-Switch，帮助电网运营商在毫秒级时间内缓解输电拥堵，提升电网调度效率与可再生能源消纳能力。",
+      "title": "Zed开源GPU加速Rust UI框架GPUI",
+      "url": "https://github.com/zed-industries/gpui",
+      "source": "GitHub Trending",
+      "summary": "Zed Industries开源GPUI，一个面向Rust的GPU加速UI框架，融合即时模式与保留模式两种范式，可用于构建高性能桌面编辑器界面，解决Rust生态缺乏成熟原生GUI框架的问题。",
       "importance": 7
     },
     {
-      "title": "gpui：Rust高性能GPU加速UI框架",
-      "url": "https://github.com/zed-industries/gpui",
+      "title": "开源插件将工具输出移出编码智能体上下文窗口",
+      "url": "https://github.com/mksglu/context-mode",
       "source": "GitHub Trending",
-      "summary": "Zed团队开源的Rust UI框架，结合即时模式与保留模式，利用GPU加速渲染，旨在为桌面应用提供高性能、低延迟的界面开发能力，适合构建编辑器等复杂交互场景。",
+      "summary": "context-mode是本地免费插件，通过沙箱与SQLite FTS5搜索把工具输出移出编码智能体的上下文窗口，宣称上下文字节数减少99%，兼容Claude Code、Codex、Gemini等。",
+      "importance": 7
+    },
+    {
+      "title": "DeepMind推出CANOS缓解电网拥堵",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "DeepMind Blog",
+      "summary": "DeepMind发布CANOS-PST与CANOS-Switch，帮助电网运营商在毫秒级时间内缓解电力拥堵，提升可再生能源并网调度效率。",
       "importance": 6
     }
   ],
   "finance_briefs": [
     {
-      "title": "沙特Kingdom Holding拟38亿美元收购利雅得银行股权",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
-      "source": "Bloomberg Markets",
-      "summary": "沙特亿万富翁阿尔瓦利德亲王的投资公司Kingdom Holding达成协议，拟以143亿里亚尔（约38亿美元）从公共投资基金收购利雅得银行部分股权，进一步整合沙特金融资产。",
-      "importance": 8
-    },
-    {
-      "title": "阿斯利康接近以100亿美元收购罕见病生物技术公司Rhythm",
+      "title": "阿斯利康接近以100亿美元收购Rhythm",
       "url": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "summary": "阿斯利康接近达成约100亿美元收购罕见病生物技术公司Rhythm的交易，后者旗下肥胖症治疗药物Imcivree将助力英国药企提升营收，强化罕见病与代谢疾病管线。",
+      "summary": "阿斯利康接近达成约100亿美元交易收购罕见病生物技术公司Rhythm，后者肥胖症治疗药物Imcivree将助其提升营收。",
       "importance": 8
     },
     {
-      "title": "红海油轮遇袭，油价跌至八月以来低点",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "summary": "一艘马绍尔群岛籍油轮在霍尔木兹海峡遭不明 projectile 袭击，船上有多名印度船员；与此同时美伊和谈希望升温，基准油价跌至八月以来最低，地缘风险与和平预期交织。（多家报道）",
-      "importance": 8
+      "title": "王兴减持理想超1866万股，黄峥减持拼多多380万股",
+      "url": "https://www.36kr.com/newsflashes/4110235911276296",
+      "source": "36氪快讯",
+      "summary": "SEC文件显示，王兴旗下平台12月1日至10日连续8个交易日卖出约1866.82万股理想A类普通股，套现约1.06亿美元；黄峥同期减持拼多多380万股。",
+      "importance": 7
     },
     {
-      "title": "瑞安航空与Jet2数据泄露影响57.5万乘客",
+      "title": "欧洲电力市场剧烈波动敲响冬季警钟",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+      "source": "Bloomberg Markets",
+      "summary": "欧洲电力市场经历动荡一周，风电与光伏实际发电量大幅偏离预测，交易员措手不及，市场警示冬季供电与价格风险。",
+      "importance": 7
+    },
+    {
+      "title": "沙特王国控股38亿美元收购利雅得银行股权",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+      "source": "Bloomberg Markets",
+      "summary": "沙特王子阿尔瓦利德旗下王国控股拟以143亿里亚尔（约38亿美元）从公共投资基金手中收购利雅得银行部分股权。",
+      "importance": 6
+    },
+    {
+      "title": "瑞安航空与Jet2共57.5万乘客数据遭泄露",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "summary": "瑞安航空约50万乘客、Jet2约7.5万客户遭遇数据泄露，部分个人数据受影响，两家公司已通报并配合调查，事件凸显航空业网络安全风险。",
-      "importance": 7
-    },
-    {
-      "title": "乐高母公司拟全面收购英国主题公园运营商Merlin",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "summary": "乐高母公司Kirkbi宣布将收购其尚未持有的Merlin Entertainments 52.5%股份，交易完成后将全面控股这家英国主题公园巨头，扩展乐高乐园等线下娱乐版图。",
-      "importance": 7
+      "summary": "瑞安航空约50万乘客、Jet2约7.5万客户的有限个人数据在数据泄露事件中受影响，两家航司已作出回应。",
+      "importance": 6
     }
   ],
   "politics_briefs": [
     {
-      "title": "塞尔维亚炸药厂连环爆炸致11死逾1600伤",
-      "url": "https://www.dw.com/zh/塞尔维亚炸药厂爆炸-至少11死-逾1600人伤/a-80209004?maca=chi-rss-chi-all-1127-rdf",
-      "source": "DW 中文",
-      "summary": "贝尔格莱德西南约30公里的巴里奇镇一家炸药厂周六凌晨发生连环爆炸，至少11人死亡、1600多人受伤，死者含一名消防员，14名中国公民留院治疗。当局宣布紧急状态并疏散全镇，未排除 sabotage 可能，欧盟表示愿提供援助。（多家报道）",
-      "importance": 9
+      "title": "塞尔维亚武器工厂爆炸致11人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "塞尔维亚首都贝尔格莱德附近一家武器制造厂发生多次爆炸，造成11人死亡、数百人受伤，当局未排除蓄意破坏可能。（多家报道）",
+      "importance": 8
     },
     {
-      "title": "G20峰会迈阿密举行，普京视频参会、泽连斯基被边缘化",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
-      "source": "Bloomberg Markets",
-      "summary": "特朗普称普京将以视频方式参加为期两天的G20峰会，乌克兰领导人未获邀请；习近平应特朗普邀请已离京赴迈阿密参会，峰会聚焦大国协调与地缘冲突。（多家报道）",
-      "importance": 9
-    },
-    {
-      "title": "印度通过议会扩员法案，莫迪获政治胜利",
+      "title": "印度通过议会扩容法案，莫迪获政治胜利",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
       "source": "Bloomberg Markets",
-      "summary": "印度通过法律将下议院规模扩大50%，并为女性保留三分之一席位，为莫迪政府赢得重要政治成果，但选区重划与联邦权力平衡仍存争议。",
-      "importance": 7
+      "summary": "印度批准将人民院规模扩大50%，并为女性保留三分之一席位，被视为总理莫迪的一项重大政治胜利。",
+      "importance": 8
+    },
+    {
+      "title": "DeepSeek冲刺科创板，估值目标2500亿美元",
+      "url": "https://www.dw.com/zh/deepseek冲刺科创板-估值目标2500亿美元/a-80191197?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "summary": "知情人士称DeepSeek拟明年2月6日前递交科创板上市申请，目标估值约2500亿美元，接近10月融资时三倍，同时面临美国芯片出口管制等压力。",
+      "importance": 8
     }
   ],
-  "editor_note": "GPT-6.3 Astra以三倍成本优势登场，AI竞赛从参数转向性价比与落地；塞尔维亚爆炸与G20动向提醒地缘风险仍主导宏观情绪。",
+  "editor_note": "今日AI竞赛重心从参数转向成本与落地，GPT-6.3 Astra与安全测试案例同现；资本端减持与巨额并购并行，需关注估值与监管双重压力。",
   "keywords": [
     "GPT-6.3 Astra",
-    "OpenAI",
-    "阿斯利康收购",
-    "油价下跌",
+    "DeepSeek IPO",
+    "阿斯利康",
+    "Firefox漏洞",
+    "减持",
     "塞尔维亚爆炸",
-    "G20峰会",
-    "利雅得银行",
-    "数据泄露"
+    "电力市场",
+    "开源框架"
   ],
   "trading": {
-    "market_overview": "美股主要指数技术面整体偏弱：SPY 现价 705.29 低于 SMA20（725.29）、SMA50（748.92）与 SMA200（735.34），RSI 仅 36.8 且 MACD 死叉；QQQ 虽日内反弹 1.26%，但较 52 周高点仍低 16.03%。加密资产处于极度恐慌氛围（恐慌贪婪指数 7），总市值 1.79 万亿美元、24 小时跌 1.11%，BTC 主导率 54.6%；BTC、ETH、SOL 均为空头排列，RSI 在 33.5-38.5 区间，但三者 MACD 已出现金叉，属弱势中的动量修复信号。中概股技术面分化：PDD 近 5 日涨 9.03%、RSI 64.6 且站上三条均线；BABA、0700.HK 仍为空头排列，JD 则 MACD 金叉、RSI 56.7。商品外汇方面，黄金期货与 WTI 原油均呈空头排列，原油单日跌 5.75%、RSI 32.6；美元指数 RSI 70.2 进入超买并接近 52 周高点，10Y 美债收益率 MACD 死叉且接近 52 周低点。",
+    "market_overview": "美股方面，SPY 现价 705.29 低于 SMA20 725.29 与 SMA50 748.92，较 52 周高回撤 9.77%，RSI14 36.8 并触发 MACD 死叉，5 日 -3.13%，整体处于均线下方整理；QQQ RSI14 43，科技权重分化明显，仅 META 呈多头排列（RSI 62.5、单日 +5.85%），而 MSFT RSI 31.8、NVDA 空头排列且 5 日 -8.13%，弱势标的居多。加密方面，恐慌贪婪指数低至 7（极度恐慌），总市值 1.79T USD、24h -1.02%，BTC 主导率 54.6%、ETH 10.2%；BTC 现价 48575 低于 SMA50 64349 与 SMA200 69707 呈空头排列，RSI14 35.1，但 MACD 已金叉；ETH、SOL RSI 分别 38.5、33.7，同样空头排列中出现 MACD 金叉，反弹与下行趋势并存。中概股技术面相对占优，PDD 现价高于三条均线、RSI 64.6、5 日 +9.03%，JD 触发 MACD 金叉且 5 日 +8.39%，BABA 仍空头排列，腾讯现价 347.2 低于 SMA50 384.31。商品外汇与宏观方面，WTI 原油单日 -5.75%、RSI 32.6 并触发 MACD 死叉，黄金现价 3743.7 低于 SMA200 4348.63、空头排列；美元指数 RSI 70.2 超买、逼近 52 周高，10Y 美债收益率 4.88% 触发 MACD 死叉，VIX 23.25 单日 -11.36% 但仍高于 SMA20 24.21 下方附近，风险指标呈高波动后的回落形态。",
     "watchlist": [
       {
         "symbol": "META",
-        "display_name": "Meta (META)",
+        "display_name": "Meta",
         "stance": "偏上行",
-        "rationale": "现价 687.34 高于 SMA20（628.33）、SMA50（654.5）与 SMA200（627.43），呈多头排列；RSI 62.5 未达超买，MACD 柱状值 7.9492 为正且 DIF 6.3451 高于信号线 -1.6041，近 1 日涨 5.85%、近 5 日涨 9.85%，动量读数在 21 个标的中最强。"
+        "rationale": "现价 687.34 高于 SMA20 628.33、SMA50 654.5、SMA200 627.43，呈多头排列；MACD 6.3451 显著高于信号线 -1.6041，柱状图为正；RSI14 62.5 偏强未超买，单日 +5.85%、5 日 +9.85% 为全场最强动量组合。"
       },
       {
         "symbol": "NVDA",
-        "display_name": "Nvidia (NVDA)",
+        "display_name": "英伟达 (NVDA)",
         "stance": "偏下行",
-        "rationale": "现价 127.53 较 52 周高点低 47.6%，低于 SMA20（145.71）、SMA50（184.84）与 SMA200（200.23），呈空头排列；MACD 死叉且柱状值 -0.3162，RSI 32.6 接近弱势区，近 5 日跌 8.13%，技术状态为显著下行结构。"
+        "rationale": "现价 127.53 较 52 周高回撤 47.6%，5 日跌 8.13%；SMA20 145.71、SMA50 184.84、SMA200 200.23 呈空头排列，MACD -15.1686 低于信号线 -14.8524 形成死叉，RSI14 32.6 逼近超卖，技术结构全面偏弱。"
       },
       {
-        "symbol": "BTC-USD",
-        "display_name": "Bitcoin (BTC-USD)",
-        "stance": "中性",
-        "rationale": "现价 48638.29 低于 SMA20（53025.41）、SMA50（64351.1）与 SMA200（69707.4），SMA50 下穿 SMA200 死叉且空头排列；但 MACD 已金叉，柱状值 282.24，RSI 35.2，近 5 日涨 2.83%，呈弱势中的动量修复混合信号。"
+        "symbol": "MSFT",
+        "display_name": "微软 (MSFT)",
+        "stance": "偏下行",
+        "rationale": "现价 439.91 低于 SMA20 482.09 与 SMA50 511.04，仅略高于 SMA200 448.63；较 52 周高回撤 21.33%，RSI14 31.8 接近超卖阈值，MACD -18.3486 低于信号线 -14.5851 且柱状图为负，动量与趋势指标同步走弱。"
       },
       {
         "symbol": "PDD",
         "display_name": "拼多多 (PDD)",
         "stance": "偏上行",
-        "rationale": "现价 91.52 高于 SMA20（85.44）、SMA50（82.11）与 SMA200（88.11），RSI 64.6 接近但未超买；MACD 2.1519 高于信号线 1.8456，近 1 日涨 4.64%、近 5 日涨 9.03%，在中概股中技术读数偏强。"
+        "rationale": "现价 91.52 高于 SMA20 85.44、SMA50 82.11 与 SMA200 88.11，均线结构转多；MACD 2.1519 高于信号线 1.8456，柱状图为正；RSI14 64.6 偏强未超买，5 日 +9.03%、单日 +4.64%，为中概股中技术动量最突出者。"
       },
       {
         "symbol": "DX-Y.NYB",
-        "display_name": "美元指数 (DX-Y.NYB)",
-        "stance": "偏上行",
-        "rationale": "现价 105.49 高于 SMA20（104.35）、SMA50（102.98）与 SMA200（100.52），呈多头排列且接近 52 周高点（仅低 0.25%）；MACD 金叉，DIF 0.7224 高于信号线 0.6775，但 RSI 70.2 已进入超买区，需注意技术性过热读数。"
+        "display_name": "美元指数 (DXY)",
+        "stance": "中性",
+        "rationale": "现价 105.49 高于 SMA20 104.35、SMA50 102.98、SMA200 100.52 呈多头排列，MACD 0.7224 高于信号线 0.6775 形成金叉；但 RSI14 70.2 已入超买区且逼近 52 周高（仅差 0.25%），强趋势与超买读数并存，方向信号相互抵消，技术状态判定为中性。"
       }
     ],
-    "risk_caveat": "本报告所有读数均基于公开行情数据的技术指标计算，过去走势不代表未来表现；指标状态仅为客观描述，不构成任何预测或操作建议，仅供技术指标解读参考。",
+    "risk_caveat": "本报告仅为技术指标读数的客观复述，不构成任何投资建议；过去走势不代表未来表现，指标信号亦可能失效，仅供技术指标解读参考。",
     "tickers": [
       {
         "symbol": "SPY",
@@ -372,18 +372,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 48638.29,
-        "pct1Day": 2.176854206684849,
-        "pct5Day": 2.8347585286457546,
-        "pct52WeekHigh": -50.298393837765154,
-        "pct52WeekLow": 19.024993435531044,
-        "sma20": 53025.4080078125,
-        "sma50": 64351.097109375,
-        "sma200": 69707.39654296875,
-        "rsi14": 35.236511210642576,
-        "macd": -5037.708705072357,
-        "macdSignal": -5319.94571710009,
-        "macdHistogram": 282.2370120277337,
+        "currentPrice": 48575.09,
+        "pct1Day": 2.0440868502283833,
+        "pct5Day": 2.7011362993484074,
+        "pct52WeekHigh": -50.36297549779994,
+        "pct52WeekLow": 18.87033381272921,
+        "sma20": 53022.248046875,
+        "sma50": 64349.833125,
+        "sma200": 69707.080546875,
+        "rsi14": 35.06211430621656,
+        "macd": -5042.75023819202,
+        "macdSignal": -5320.9540237240235,
+        "macdHistogram": 278.20378553200317,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -409,18 +409,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 1492.62,
-        "pct1Day": 2.3951036094115494,
-        "pct5Day": 4.464388042464285,
-        "pct52WeekHigh": -56.072250203412544,
-        "pct52WeekLow": 19.838920536041954,
-        "sma20": 1549.884698486328,
-        "sma50": 1856.5534985351562,
-        "sma200": 2056.019309082031,
-        "rsi14": 38.51452869057514,
-        "macd": -114.64037112524716,
-        "macdSignal": -131.19740134314634,
-        "macdHistogram": 16.557030217899182,
+        "currentPrice": 1492.52,
+        "pct1Day": 2.388243517518816,
+        "pct5Day": 4.457389316194882,
+        "pct52WeekHigh": -56.07519319960692,
+        "pct52WeekLow": 19.83089177315951,
+        "sma20": 1549.8796997070312,
+        "sma50": 1856.5514990234376,
+        "sma200": 2056.0188092041017,
+        "rsi14": 38.50421017162332,
+        "macd": -114.6483463856639,
+        "macdSignal": -131.1989963952297,
+        "macdHistogram": 16.5506500095658,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -441,18 +441,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 58.2,
-        "pct1Day": 1.9456197132531994,
-        "pct5Day": -2.431404429205918,
-        "pct52WeekHigh": -60.73298429319372,
-        "pct52WeekLow": 9.137018714185901,
-        "sma20": 64.7780948638916,
-        "sma50": 76.97064987182617,
-        "sma200": 85.88666931152343,
-        "rsi14": 33.524138802008494,
-        "macd": -5.617261933462629,
-        "macdSignal": -5.68476128884043,
-        "macdHistogram": 0.06749935537780072,
+        "currentPrice": 58.27,
+        "pct1Day": 2.068234719781168,
+        "pct5Day": -2.3140538847049625,
+        "pct52WeekHigh": -60.6857559237869,
+        "pct52WeekLow": 9.268283169684063,
+        "sma20": 64.7815948486328,
+        "sma50": 76.97204986572265,
+        "sma200": 85.88701930999756,
+        "rsi14": 33.68589636147796,
+        "macd": -5.611677912223087,
+        "macdSignal": -5.683644484592522,
+        "macdHistogram": 0.07196657236943516,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -765,13 +765,13 @@
       "timestamp": "2026-12-13T00:00:00.000Z"
     },
     "crypto_global": {
-      "totalMarketCapUsd": 1789959259709.0227,
-      "total24hVolumeUsd": 38110819626.3381,
-      "marketCapChangePct24h": -1.1096856078817134,
-      "btcDominance": 54.555588922075025,
-      "ethDominance": 10.187949708875681,
+      "totalMarketCapUsd": 1789179496471.5117,
+      "total24hVolumeUsd": 38005517244.455605,
+      "marketCapChangePct24h": -1.024820691268336,
+      "btcDominance": 54.550814073026,
+      "ethDominance": 10.181164852824672,
       "activeCryptocurrencies": 20886
     },
-    "generated_at": "2026-12-13T07:57:42.245Z"
+    "generated_at": "2026-12-13T08:10:23.052Z"
   }
 }

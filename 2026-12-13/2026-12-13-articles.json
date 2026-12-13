@@ -6,120 +6,120 @@
       "title": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "meta": "JavaScript · ★ 38,176 · 🍴 2,743 · 📈 1,274 stars today",
+      "meta": "JavaScript · ★ 38,190 · 🍴 2,743 · 📈 1,274 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "本地免费插件，把工具输出移出编码 Agent 的上下文窗口，避免无关结果挤占 token。内部用沙箱隔离加 SQLite FTS5 全文检索按需取回内容，官方称上下文字节数可减少约 99%。兼容 Claude Code、Codex、OpenCode、Gemini 等多家 Agent，适合长时间运行、工具调用频繁的开发场景。"
+      "summary": "本地免费插件，把工具输出移出编码 Agent 的上下文窗口，通过沙盒和 SQLite FTS5 全文检索按需取用，使上下文字节量减少约 99%。兼容 Claude Code、Codex、OpenCode、Gemini 等主流编码 Agent，适合需要长时间运行、工具调用频繁而上下文容易爆满的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "excerpt": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "meta": "Rust · ★ 6,176 · 🍴 529 · 📈 649 stars today",
+      "meta": "Rust · ★ 6,181 · 🍴 528 · 📈 649 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Zed 编辑器团队开源的 Rust GPU 加速 UI 框架，融合 immediate mode 与 retained mode 两种范式，兼顾声明式布局的直观和保留式状态的高效。基于 GPU 渲染，面向需要高性能桌面界面的 Rust 开发者，可用于构建代码编辑器、IDE 等对渲染延迟敏感的本地应用。"
+      "summary": "Zed 团队开源的 Rust GPU 加速 UI 框架，融合立即模式与保留模式两种范式。面向需要高性能、低延迟桌面界面的 Rust 开发者，尤其适合代码编辑器这类复杂交互场景，也是 Zed 编辑器自身的界面基础。"
     },
     {
       "sourceId": "github-trending",
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "excerpt": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, K",
-      "meta": "Python · ★ 24,149 · 🍴 2,514 · 📈 927 stars today",
+      "meta": "Python · ★ 24,156 · 🍴 2,515 · 📈 927 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "让 AI Agent 在聊天平台里实际执行任务的编排框架，支持 Workflow、知识库和插件系统。可接入 Discord、Slack、Telegram、企业微信、公众号、飞书、钉钉、QQ、WhatsApp、Matrix 等平台，适合团队把大模型能力嵌入现有 IM 工作流，做客服、问答与自动化助手。"
+      "summary": "让 AI Agent 直接在各种聊天平台里干活，提供 Workflow、Agent、知识库编排与插件系统，已接入 Discord、Slack、Telegram、企业微信、公众号、飞书、钉钉、QQ、WhatsApp 等渠道。适合团队把 AI 能力嵌入现有 IM 工作流，做客服、通知与自动化问答。"
     },
     {
       "sourceId": "github-trending",
       "title": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "excerpt": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "meta": "Go · ★ 39,562 · 🍴 14,434 · 📈 1,090 stars today",
+      "meta": "Go · ★ 39,575 · 🍴 14,436 · 📈 1,090 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "自主渗透测试系统，可自托管、不绑定特定模型，每个结论都附带可核验的证据，强调发现可复现。它是 Autumn-27/ARTEX 的社区延续版本，采用 AGPL-3.0 协议。适合安全团队在授权范围内做自动化漏洞探测与报告生成，降低人工重复测试成本。"
+      "summary": "开源自托管的 AI 自主渗透测试系统，模型无关，强调每条漏洞结论都有可验证的证据支撑。它是 Autumn-27/ARTEX 的社区延续版，采用 AGPL-3.0。适合安全团队和渗透测试人员用自动化手段做资产探测与漏洞验证。"
     },
     {
       "sourceId": "github-trending",
       "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
       "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
       "excerpt": "",
-      "meta": "Lua · ★ 2,224 · 🍴 853 · 📈 108 stars today",
+      "meta": "Lua · ★ 2,224 · 🍴 855 · 📈 108 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Path of Building 社区版针对《流放之路 2》的构筑规划工具，用于计算天赋树、装备与技能组合下的伤害、防御等数值。由社区维护，延续 PoE1 版本的离线配装模拟思路，适合追求极限配装与 build 验证的玩家在进游戏前先做数值推演。"
+      "summary": "Path of Building 社区版针对《流放之路 2》的天赋与装备规划工具，用于离线模拟角色构筑、计算属性与伤害数值。适合 PoE2 玩家在开荒和后期优化 build 时做配装对比与加点规划。"
     },
     {
       "sourceId": "github-trending",
       "title": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "excerpt": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "meta": "JavaScript · ★ 86,474 · 🍴 6,219 · 📈 1,416 stars today",
+      "meta": "JavaScript · ★ 86,481 · 🍴 6,219 · 📈 1,416 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向编码 Agent 的安全审计技能包，把审计拆成多个阶段执行，产出机器可读的发现结果并支持独立复核，减少模型臆造漏洞。由 Cloudflare 开源，适合把自动化安全审查接入 CI 或代码评审流程，供安全工程师和开发者快速排查风险点。"
+      "summary": "Cloudflare 推出的编码 Agent 技能，用于执行多阶段安全审计，产出经过独立验证、机器可读的发现结果。适合把安全审查接入 AI 编码流程的团队，在代码提交前自动识别风险并生成可追踪的结构化报告。"
     },
     {
       "sourceId": "github-trending",
       "title": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "excerpt": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "meta": "TypeScript · ★ 93,700 · 🍴 14,816 · 📈 607 stars today",
+      "meta": "TypeScript · ★ 93,707 · 🍴 14,817 · 📈 607 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "开源实时全球情报仪表盘，同时提供 REST API 与 MCP server，汇集地缘政治、冲突动态、航运咽喉要道、市场行情和国家风险等数据。适合分析师、研究人员或 AI Agent 通过 MCP 接入实时态势数据，用于风险监测与情报汇总看板。"
+      "summary": "开源实时全球情报仪表盘，同时提供 REST API 和 MCP server，覆盖地缘政治、冲突、航运咽喉、市场与国家风险等数据。适合分析师、研究人员或 AI Agent 集成实时态势数据，用于监控与风险研判。"
     },
     {
       "sourceId": "github-trending",
       "title": "CopilotKit/OpenBot",
       "url": "https://github.com/CopilotKit/OpenBot",
       "excerpt": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "meta": "TypeScript · ★ 15,625 · 🍴 2,209 · 📈 229 stars today",
+      "meta": "TypeScript · ★ 15,627 · 🍴 2,210 · 📈 229 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "闭源 AI Bot 的开源可自托管替代方案，定位生产可用且高度可定制，强调兼容任意 Agent、任意模型与任意工具，可接入各类技术栈。适合希望掌握数据主权、又不想从零搭建对话机器人基础设施的团队，用于内部助手或产品内嵌智能交互。"
+      "summary": "闭源 AI Bot 的开源可自托管替代方案，强调生产可用与高度可定制，可接入任意 Agent、模型和工具，适配各类技术栈。适合希望掌控数据与部署、又不想被单一厂商绑定的团队自建对话机器人。"
     },
     {
       "sourceId": "github-trending",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "excerpt": "The agent that grows with you",
-      "meta": "Python · ★ 271,279 · 🍴 62,172 · 📈 342 stars today",
+      "meta": "Python · ★ 271,280 · 🍴 62,171 · 📈 342 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "NousResearch 推出的 Agent 项目，主打伴随使用不断成长的智能体，可延续 Hermes 系列模型的能力积累。仓库描述较简短，具体架构与接入方式需查阅文档。适合关注开源 Agent 演进、希望基于 Hermes 模型搭建可迭代助手的开发者与研究团队。"
+      "summary": "NousResearch 推出的 Hermes Agent，定位为随使用不断成长的智能体。官方描述极简，未透露具体实现细节；从命名看延续 Hermes 模型生态，适合关注开源 Agent 框架与自进化能力的开发者跟进。"
     },
     {
       "sourceId": "github-trending",
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "excerpt": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "meta": "JavaScript · ★ 210,956 · 🍴 12,592 · 📈 1,109 stars today",
+      "meta": "JavaScript · ★ 210,971 · 🍴 12,590 · 📈 1,109 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "给 AI 编码 Agent 加一层“最懒资深工程师”式思维约束，引导它优先复用现有实现、少写新代码，奉行“最好的代码是没写的代码”。适合希望抑制模型过度工程、减少冗余改动和代码膨胀的开发者，在代码生成与重构场景中控制输出规模。"
+      "summary": "让 AI 编码 Agent 像\"最懒的资深工程师\"那样思考，推崇能少写就少写、最好的代码是没写的代码，从而抑制过度设计和无谓改动。适合对 AI 生成代码量不满、希望减少冗余实现的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "weave-os/router",
       "url": "https://github.com/weave-os/router",
       "excerpt": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "meta": "Go · ★ 6,385 · 🍴 482 · 📈 293 stars today",
+      "meta": "Go · ★ 6,390 · 🍴 482 · 📈 293 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向 Agent 系统的模型路由层，在 50 毫秒内把每条 prompt 分派给最合适的模型，官方称只需改一个 endpoint 即可降低 40% 至 70% 成本。适合已接入多家模型、需要按任务难度和价格动态选型以控制调用开销的 Agent 开发者。"
+      "summary": "面向 Agent 系统的模型路由器，能在 50ms 内把每条 prompt 分派给最合适的模型，只需改一个 endpoint 即可降低 40%–70% 的调用成本。适合同时接入多家模型、希望在质量与费用间自动权衡的团队。"
     },
     {
       "sourceId": "github-trending",
       "title": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "excerpt": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "meta": "TypeScript · ★ 10,279 · 🍴 1,273 · 📈 1,618 stars today",
+      "meta": "TypeScript · ★ 10,300 · 🍴 1,273 · 📈 1,618 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "跨平台成人内容聚合客户端，整合图集、视频、音声、小说与游戏资源，提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载和隐私保护功能。面向成年用户在多平台上统一浏览与管理内容，仓库标注含成人内容，使用需注意当地法规与年龄限制。"
+      "summary": "跨平台成人内容聚合客户端，汇集图集、视频、音声、小说与游戏资源，提供聚合搜索、排行榜、阅读与播放、订阅追更、离线下载和隐私保护功能。面向需要统一入口管理多源内容并进行离线收藏的用户。"
     },
     {
       "sourceId": "v2ex-hot",
@@ -258,19 +258,19 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "rust 怎么学？",
-      "url": "https://www.v2ex.com/t/1263195",
-      "excerpt": "9 回复 · Rust 节点",
-      "publishedAt": "2026-12-08T15:40:47.000Z",
+      "title": "还有必要用高级模型设计，用低级模型实现吗？",
+      "url": "https://www.v2ex.com/t/1264279",
+      "excerpt": "9 回复 · 程序员 节点",
+      "publishedAt": "2026-12-13T06:21:25.000Z",
       "category": "tech",
       "source": "V2EX"
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "还有必要用高级模型设计，用低级模型实现吗？",
-      "url": "https://www.v2ex.com/t/1264279",
-      "excerpt": "8 回复 · 程序员 节点",
-      "publishedAt": "2026-12-13T06:21:25.000Z",
+      "title": "rust 怎么学？",
+      "url": "https://www.v2ex.com/t/1263195",
+      "excerpt": "9 回复 · Rust 节点",
+      "publishedAt": "2026-12-08T15:40:47.000Z",
       "category": "tech",
       "source": "V2EX"
     },
@@ -354,7 +354,7 @@
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 发布新一代旗舰模型 GPT-6.3 Astra，称其面向最难的工作任务。"
+      "summary": "OpenAI 官网发布 GPT-6.3 Astra，称其为面向最困难工作的全新旗舰模型，但未在摘要中披露具体参数、开放时间或定价信息。"
     },
     {
       "sourceId": "openai-news",
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "Mozilla 使用 GPT-6 Cyber 进行约三周测试，报告发现 146 个 Firefox 漏洞，其浏览器工程师对结果进行评估并在修复到达用户前进行审核。"
+      "summary": "OpenAI 商业客户案例显示，Mozilla 使用 GPT-6 Cyber 在约三周测试中发现 146 个 Firefox 漏洞，相关修复由浏览器工程师评估审核后再向用户推送。"
     },
     {
       "sourceId": "openai-news",
@@ -374,7 +374,7 @@
       "publishedAt": "2026-12-10T15:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 宣布向住房加速基金提供最高 1 亿美元贷款，旨在帮助旧金山停滞的住房项目破土动工。"
+      "summary": "OpenAI 宣布向住房加速基金提供最高 1 亿美元贷款，目标是帮助旧金山停滞的住房项目开工建设。"
     },
     {
       "sourceId": "openai-news",
@@ -384,7 +384,7 @@
       "publishedAt": "2026-12-10T14:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "在世界人权日，OpenAI 分享面向使用 AI 的人权捍卫者的资源，包括账户安全、数据管理与问题报告方式。"
+      "summary": "在世界人权日，OpenAI 发文向人权捍卫者提供使用 AI 的资源，内容包括账户安全设置、数据管理与问题上报指引。"
     },
     {
       "sourceId": "openai-news",
@@ -628,7 +628,7 @@
       "publishedAt": "2026-12-11T14:59:34.000Z",
       "category": "tech",
       "source": "DeepMind Blog",
-      "summary": "DeepMind 发布 CANOS-PST 与 CANOS-Switch 两套工具，称可帮助电网运营商在毫秒级时间内缓解电网拥堵。"
+      "summary": "DeepMind 博客介绍 CANOS-PST 与 CANOS-Switch 两款工具，称可帮助电网运营商在毫秒级时间内缓解输电阻塞。"
     },
     {
       "sourceId": "deepmind-blog",
@@ -638,7 +638,7 @@
       "publishedAt": "2026-12-10T17:06:40.000Z",
       "category": "tech",
       "source": "DeepMind Blog",
-      "summary": "DeepMind 博客介绍一项面向真实场景音频的转录技术，称其准确且稳健。"
+      "summary": "DeepMind 博客发布面向真实场景音频的转录技术，称其准确且稳健，摘要未提供词错误率等具体性能数字。"
     },
     {
       "sourceId": "deepmind-blog",
@@ -900,7 +900,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Hugging Face 博客发文探讨多智能体「集群」、单体、留言板与制品库等协作形式，研究在何种情况下让智能体集群相互通信才有帮助。"
+      "summary": "Hugging Face 博客发布「训练集群、单兵、留言板与 Artifactory」系列第二部分，讨论让智能体集群相互通信在何种场景下才有帮助，摘要未提供具体数据。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -910,7 +910,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Hugging Face 博客介绍一种从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制方案。"
+      "summary": "Hugging Face 博客介绍一种从 Amazon S3 向 Hugging Face Buckets 进行 PB 级流式复制的方法，摘要未披露具体吞吐或成本数据。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -920,7 +920,7 @@
       "publishedAt": "2026-12-10T19:15:09.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Hugging Face 博客发文介绍英伟达 Nemotron 系列模型背后的开放数据集。"
+      "summary": "Hugging Face 博客刊载英伟达文章，介绍 Nemotron 系列模型背后的开放数据集，摘要未给出数据规模或具体指标。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -930,7 +930,7 @@
       "publishedAt": "2026-12-10T15:05:52.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Hugging Face 博客发文介绍 AllenAI 利用 Google Cloud TPU 训练下一代 Olmo 模型。"
+      "summary": "Hugging Face 博客刊载 AllenAI 文章，介绍使用 Google Cloud TPU 训练下一代 Olmo 模型，摘要未披露算力规模或训练进展数据。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -1175,7 +1175,7 @@
       "meta": "👍 131",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "针对现有 3D 生成模型产出网格、辐射场与 Gaussian splat 缺乏可编辑、可仿真、可制造结构的问题，综述提出将空间与动态内容表示为可执行程序的 3D coding 范式，由软件宿主将程序转为几何，系统梳理其表示、方法、基准与应用。"
+      "summary": "针对3D生成模型输出缺乏可编辑与可制造结构的问题，本文提出「3D Coding」：将空间与动态内容表示为可执行程序，由宿主软件将其转为几何与外观。工作系统梳理其基础、表示、方法、基准与应用，为结构化3D内容生成提供统一框架。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1186,7 +1186,7 @@
       "meta": "👍 87",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "大基础模型学到的知识常无法稳定表达或使用，如改写问题即破坏事实回忆、答对视觉题却未用图像。论文将这一差距定义为 latent knowledge，系统分析其成因、检测与利用方式，旨在挖掘模型已具备但未可靠调用的知识。"
+      "summary": "大基础模型掌握的知识并不总能被稳定表达或调用，如改写问题即破坏事实回忆。本文将这类已学但未可靠使用的信息定义为「潜在知识」，系统研究其成因与利用方式，提出挖掘和激发模型潜在知识的方法路径。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1197,7 +1197,7 @@
       "meta": "👍 54",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "机器人使用智能体需兼顾实时执行与开放世界泛化。论文观察到显式推理的需求与文本式动作表示绑定，采用代码式动作表示可改变这一权衡，提出 PyRUA-Coder 1.0 实时开放世界机器人智能体，在保证泛化的同时提升执行效率。"
+      "summary": "机器人使用智能体需兼顾实时执行与开放世界泛化。作者观察到显式推理需求与文本动作表示强耦合，改用代码式动作表示后二者矛盾缓解。据此提出PyRUA-Coder 1.0，向实时开放世界机器人智能体迈进。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1208,7 +1208,7 @@
       "meta": "👍 42",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "角色图像动画现有方法只能忠实复制参考视频动作，难按需求修改方向等运动属性。论文提出指令引导的角色动画方法，借助指令对比学习注入可编辑的运动控制，使创作者能在保留原视频运动的同时定向调整特定属性。"
+      "summary": "现有角色图像动画方法只忠实复制参考视频动作，难以修改方向等运动属性。本文提出基于指令对比的指令引导角色动画方法，在保持外观的同时按文本指令调整指定运动属性，突破单纯动作复制的局限。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1219,7 +1219,7 @@
       "meta": "👍 40",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "从栅格图像恢复可编辑矢量图需推断形状、颜色分配与绘制顺序。StruC 提出图像条件 SVG 生成方法，在空间结构化轮廓潜空间中联合学习这些属性，生成结构清晰的 SVG，提升可编辑性与重建质量。"
+      "summary": "从栅格图像恢复可编辑矢量图需推断形状、上色与绘制顺序。本文提出StruC，一种图像条件SVG生成方法，在空间结构化潜空间中耦合学习轮廓等属性，生成结构规整、可编辑的SVG。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1230,7 +1230,7 @@
       "meta": "👍 37",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "VLA 模型依赖大规模遥操作轨迹，限制可扩展性。MiDiVLA 提出从无标注互联网视频中以多尺度解耦的动态信息学习潜在动作，用于 VLA 预训练，减少对遥操作数据的依赖并提升机器人操作泛化能力。"
+      "summary": "VLA模型依赖大规模遥操作轨迹，扩展受限。本文提出MiDiVLA，从无标注互联网视频中经多尺度解耦动态学习潜动作，用于VLA预训练，降低对遥操作数据的依赖，提升机器人操作的可扩展性。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1241,7 +1241,7 @@
       "meta": "👍 36",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "扩散与流匹配模型在文本、布局与结构上表现不佳，自然语言提示难以精确指定字形与构图。论文提出「Code as Pixels」，用语言模型程序描述场景布局与几何，再由渲染驱动图像生成，兼顾精确结构与真实感。"
+      "summary": "扩散与流匹配模型在文本、布局与结构生成上仍薄弱，自然语言提示难以精确指定字形与坐标。本文借鉴图形学将场景构建与渲染分离的思路，提出「Code as Pixels」，用语言模型程序构建布局几何，再交由扩散模型渲染成像素。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1252,7 +1252,7 @@
       "meta": "👍 33",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "搜索智能体的开放网络能力不仅取决于权重，也取决于其 harness。论文提出测试时 Harness 递归自我改进（Harness RSI），针对开放网络搜索中验证、归因与编辑的难点设计改进机制，无需更新权重即可持续提升搜索智能体表现。"
+      "summary": "搜索智能体的开放网页能力不仅取决于权重，也取决于其harness。本文提出测试时Harness递归自我改进（Harness RSI），针对开放网页搜索在验证、归因与编辑上的困难设计改进机制，推动搜索智能体演化。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1263,7 +1263,7 @@
       "meta": "👍 32",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "论文提出 Search-Engine Bench，首个评估编码智能体开发与优化搜索引擎能力的基准，系统考察编码智能体能否在真实场景中自主构建有效且高效的搜索引擎，为智能体自主软件工程能力提供量化评测。"
+      "summary": "本文提出Search-Engine Bench，首个评估编码智能体自主构建与优化搜索引擎能力的基准，系统考察其在真实场景下能否造出有效且高效的搜索引擎，为智能体工程能力评测提供新维度。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1274,7 +1274,7 @@
       "meta": "👍 32",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "家庭移动操作需在跨房间搜索与双臂操控间切换，单一 M-LLM 驱动面临自我视角可达性受限、推理慢难高频控制等障碍。MobileRUA 提出智能体框架，解耦高层决策与底层执行，提升家庭场景下移动操作的成功率与实时性。"
+      "summary": "家庭移动操作需在跨房间搜索与双臂操作间交替。单一M-LLM驱动面临自视角可达性受限、推理慢难支持高频控制等障碍。本文提出MobileRUA智能体框架，通过模块化设计应对上述三方面挑战。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1285,7 +1285,7 @@
       "meta": "👍 29",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "从俯视布局生成真实 3D 城市场景，现有方法难以兼顾细节几何与布局保真。Planopolis 提出从单一布局生成真实 3D 城市世界的方法，利用语义引导改善新生成区域的外观，在忠实还原输入布局的同时产出精细几何与真实感。"
+      "summary": "从俯视布局生成逼真3D城市场景时，现有方法难以兼顾几何细节与布局保真，且新场景缺乏语义引导。本文提出Planopolis，从单一布局出发生成兼具细节几何与真实外观的3D城市世界。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1296,7 +1296,7 @@
       "meta": "👍 24",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "许多视频编辑改变的是事件走向而非外观，需修改动作及其结果并保持其余内容不变，现有指令式编辑器难以胜任。论文提出基于点轨迹的智能体视频运动编辑方法，通过点轨迹定位与操控动作，实现事件级运动编辑。"
+      "summary": "许多视频编辑改变的是事件走向而非外观，需在保持其余内容不变的前提下改动动作及其结果。现有指令编辑与视频模型难以胜任。本文提出基于点轨迹的智能体式视频运动编辑方法，实现动作层面的可控编辑。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1307,7 +1307,7 @@
       "meta": "👍 21",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "连续扩散语言模型需大量训练才能学会生成机制。论文提出 SC-dLLM，首次以低数据量将预训练自回归模型转换为半连续扩散语言模型，在保留预训练知识的同时显著降低转换训练成本。"
+      "summary": "连续扩散语言模型需大量训练才能习得生成机制。本文提出SC-dLLM，首次以低数据量将预训练自回归模型转化为半连续扩散语言模型，在减少训练开销的同时保留生成质量。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1318,7 +1318,7 @@
       "meta": "👍 15",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "封存于折射容器中的标本只能隔着容器拍摄，直线射线法会把折射固化进物体，隐式方法虽追踪折射光线但渲染不足每秒一帧。VITRO 采用 Gaussian 光线追踪从折射容器中提取物体，兼顾正确折射建模与实时渲染速度。"
+      "summary": "封装于折射容器中的标本只能隔容器拍摄，直线光线法会将折射固化进物体，隐式方法追踪折射光线但渲染不足1帧/秒。本文提出VITRO，用高斯光线追踪从折射容器中提取被封存物体，兼顾重建质量与速度。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1329,7 +1329,7 @@
       "meta": "👍 14",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "多智能体视频世界模型需为共享环境中多个智能体生成未来观测，初始帧不可见区域的一致性尤为困难。论文提出基于 3D anchor 的多智能体世界生成方法，以 3D 锚点对齐跨智能体信息，提升场景一致性与生成质量。"
+      "summary": "多智能体视频世界模型需为共享环境中各智能体生成未来观测，跨智能体场景一致性（尤其初始帧不可见区域）是核心难题。本文提出Worlds at Anchor，借助3D锚点实现一致的多智能体世界生成。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1340,7 +1340,7 @@
       "meta": "👍 11",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "指令引导图像编辑在复杂指令下仍不可靠，现有基准对复杂度刻画碎片化。论文提出 C³-Edit 基准，从跨场景、约束与组合三个维度系统刻画编辑难度，并给出相应评测与分析，揭示复杂编辑的主要失败因素。"
+      "summary": "指令引导图像编辑在复杂指令下仍不可靠，现有基准对复杂度刻画碎片化。本文构建覆盖跨场景、约束与组合的新基准C³-Edit，系统刻画真实编辑难度的影响因素，并重新审视复杂指令编辑能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1351,7 +1351,7 @@
       "meta": "👍 9",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "语言模型智能体运行于构建上下文并执行动作的 harness 中。随模型增强，harness 应承担多少职责值得重思。Perdura 主张由模型决策、由运行时保存状态，将记录与状态管理外置，减少模型每步重推当前状态的负担。"
+      "summary": "语言模型智能体运行于构建上下文并执行动作的harness之中。本文提出Perdura，主张模型增强后harness应减少职责：不再维护逐步推理状态，而由模型决策、运行时仅保存状态，以简化智能体架构。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1362,7 +1362,7 @@
       "meta": "👍 6",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "机器人操作需任务级推理与精确高效执行，直接用 VLM 控制代价高且不精确。Steer-S1 提出通过可操控性预训练扩展 world-action 模型，融合 VLM 的理解能力与 WAM 的执行能力，提升操作精度与效率。"
+      "summary": "机器人操作需兼顾任务推理与精确高效执行，直接用VLM控制成本高且不精确。本文提出Steer-S1，通过可操纵性预训练扩展世界-动作模型，融合VLM的任务理解与WAM的高效动作执行能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1373,7 +1373,7 @@
       "meta": "👍 6",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "个人智能体需从长期交互中学习用户偏好、习惯与情绪并主动提供帮助。论文提出 JARVIS-Bench，基于长时程真实用户日常轨迹评测个人智能体，覆盖需求预判、主动帮助与隐式偏好推断等能力。"
+      "summary": "现有个人智能体评测多脱离真实长期交互。本文提出JARVIS-Bench，基于长时程真实用户日常轨迹评测个人智能体，考察其学习偏好、预测需求、主动提供帮助及推断未明示偏好的能力。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1384,7 +1384,7 @@
       "meta": "👍 5",
       "category": "tech",
       "source": "HuggingFace Trending Papers",
-      "summary": "LLM 智能体复用过往经验或示范中的程序性知识可提升效率，但将检索到的技能直接加入上下文易受干扰。B-MEM 提出基于信念的程序性知识使用方法，先校验技能与当前信念的一致性再调用，提升任务执行的可靠性与效率。"
+      "summary": "LLM智能体可复用经验中提炼的技能，但直接把检索技能放入上下文易引入偏差。本文提出B-MEM，基于信念对程序性知识进行筛选与使用，使智能体依据当前信念调用技能，提升任务执行的可靠性与效率。"
     },
     {
       "sourceId": "huggingface-papers",
@@ -1494,7 +1494,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "category": "tech",
       "source": "TLDR AI",
-      "summary": "TLDR AI 2026 年 12 月 11 日刊列出三条要闻：SpaceX Colossus 3、Anthropic 研发提速、Gemini Transcribe 1。"
+      "summary": "TLDR AI 2026 年 12 月 11 日刊提及 SpaceX Colossus 3、Anthropic 研发加速以及 Gemini Transcribe 1 等条目，摘要未提供具体数字或细节。"
     },
     {
       "sourceId": "tldr-ai",
@@ -1945,7 +1945,7 @@
       "publishedAt": "2026-12-12T04:30:34.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "据 Latent Space 报道，OpenAI 于 2026 年 12 月 11 日发布 GPT-6.3 Astra，称其更智能、单任务成本降低约三分之二，原生支持音频与视频，3D 渲染能力突出，并具备持久模式。"
+      "summary": "据 Latent Space 报道，OpenAI 于 2026 年 12 月 11 日发布 GPT-6.3 Astra，称其为 OpenAI 第 11 个生日礼物：任务更智能、单任务成本降低约 3 倍，支持原生音视频，3D 渲染表现突出，并具备持久运行模式。"
     },
     {
       "sourceId": "latent-space",
@@ -1955,7 +1955,7 @@
       "publishedAt": "2026-12-12T01:57:00.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "2026 年 12 月 10 日报道，美国 TRACE Act 对开放权重模型的上传者与下载者设定了不同规则，涉及开放权重的下载追踪问题。"
+      "summary": "据 Latent Space 2026 年 12 月 10 日报道，美国「TRACE 法案」对开放权重模型的上传者与下载者设定了不同规则，重点追踪 Open Weights 的下载行为。"
     },
     {
       "sourceId": "latent-space",
@@ -1965,7 +1965,7 @@
       "publishedAt": "2026-12-10T21:51:50.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 与 Syntax 合作专访 Lovable 联合创始人兼 CTO Fabian，解析这家估值 130 亿美元的「氛围编程」公司；节目中讨论给 100 个编码智能体同一问题、无法编译的答案全部弃用的做法。"
+      "summary": "Latent Space 与 Syntax.fm 联合推出 Lovable 专题，称其为估值 130 亿美元的「氛围编程」机器，并对话联合创始人兼 CTO Fabian，探讨百个编码智能体同题竞赛等工程实践。"
     },
     {
       "sourceId": "latent-space",
@@ -2128,7 +2128,7 @@
       "publishedAt": "2026-12-11T18:23:07.000Z",
       "category": "tech",
       "source": "MIT Tech Review AI",
-      "summary": "MIT 科技评论文章以 1980 年代汽车制造质量与 1992 年雷克萨斯为例，指制造业从追求产量、事后修补转向过程质量，并据此论述「暗软件工厂」是软件业的前进方向。"
+      "summary": "MIT 科技评论以 1980 年代汽车业装配缺陷与 1992 年雷克萨斯为引，讨论「暗软件工厂」为何是软件生产的前进方向，但摘要未给出具体数据或机构结论。"
     },
     {
       "sourceId": "mit-tech-review-ai",
@@ -2213,13 +2213,32 @@
     },
     {
       "sourceId": "bloomberg-markets",
+      "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+      "excerpt": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit that starts on Monday, while Ukraine’s leader has been sidelined from the gathering.",
+      "publishedAt": "2026-12-13T02:54:44.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+      "excerpt": "On the trading floor Monday morning, Bo Palmgren stared at numbers that didn’t seem right: Wind and solar generation was diverging sharply from forecasts.",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "欧洲电力市场经历动荡一周，被视为对今冬供应的警示。交易员Bo Palmgren在周一早盘发现，风电与光伏实际发电量与预测出现明显偏离，加剧市场波动。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
       "title": "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
       "excerpt": "Saudi billionaire Prince Alwaleed Bin Talal’s investment company is looking to buy a stake in one of the country’s largest banks from the Public Investment Fund for 14.3 billion riyals ($3.8 billion).",
       "publishedAt": "2026-12-13T06:38:15.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "沙特亿万富翁阿尔瓦利德·本·塔拉尔亲王旗下投资公司Kingdom Holding达成协议，拟以143亿里亚尔（约38亿美元）从沙特公共投资基金（PIF）手中收购该国最大银行之一利雅得银行的股权。"
+      "summary": "沙特亿万富翁阿尔瓦利德·本·塔拉勒亲王的投资公司Kingdom Holding达成协议，拟从公共投资基金（PIF）手中收购沙特最大银行之一利雅得银行的股份，交易金额为143亿里亚尔（约合38亿美元）。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2228,8 +2247,7 @@
       "excerpt": "A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on Dec. 11, India’s Shipping Minister Sarbananda Sonowal said late Saturday.",
       "publishedAt": "2026-12-13T05:46:45.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "印度航运部长索诺瓦尔表示，一艘悬挂马绍尔群岛旗的石油及化学品运输船12月11日在通过霍尔木兹海峡时遭不明发射物击中，船上载有19名印度船员。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2237,16 +2255,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
       "excerpt": "India has cleared the way to expand the lower house of Parliament by 50% and reserve a third of seats for women, handing Prime Minister Narendra Modi a major political victory.",
       "publishedAt": "2026-12-13T03:53:13.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "印度通过议会扩员法案，将把人民院席位扩大50%，并为女性保留三分之一席位，这被视为总理莫迪的一项重大政治胜利。"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
-      "excerpt": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the gathering.",
-      "publishedAt": "2026-12-13T02:54:44.000Z",
       "category": "finance",
       "source": "Bloomberg Markets"
     },
@@ -2382,15 +2390,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-12/netflix-s-greek-hit-highlights-global-streaming-appeal-video",
       "excerpt": "Christopher Papakaliatis, creator, director and star of Netflix’s Maestro in Blue, joins Bloomberg This Weekend host Lisa Mateo to discuss the Greek television series’ international success ahead of its fourth and final season. Papakaliatis explores the business appeal of international programming f",
       "publishedAt": "2026-12-12T14:33:47.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video",
-      "excerpt": "Nasdaq Chair and CEO Adena Friedman tells Bloomberg This Weekend host Christina Ruffini how artificial intelligence and data sharing across 2,800 banks are helping combat financial crime, calling for a national fraud strategy that could expand globally. Friedman also discusses corporate governance, ",
-      "publishedAt": "2026-12-12T14:28:42.000Z",
       "category": "finance",
       "source": "Bloomberg Markets"
     },
@@ -2581,8 +2580,7 @@
       "excerpt": "Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues",
       "publishedAt": "2026-12-13T05:00:17.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "阿斯利康接近达成约100亿美元收购罕见病生物技术公司Rhythm的交易，后者旗下肥胖症治疗药物Imcivree将助力这家英国药企提升营收。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2591,8 +2589,7 @@
       "excerpt": "Expanded beverage menus help boost customer footfall outside peak mealtimes",
       "publishedAt": "2026-12-13T05:00:17.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "快餐连锁企业正扩大冰饮菜单，以吸引Z世代顾客，并提升非用餐高峰时段的客流量。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2601,8 +2598,7 @@
       "excerpt": "Insurance group Hiscox’s shares have become reassuringly expensive",
       "publishedAt": "2026-12-13T05:00:17.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "英国保险公司Hiscox股价已升至令收购方难以低价得手的水平，被视为少数不会被廉价收购的英国公司之一。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2611,8 +2607,7 @@
       "excerpt": "Nigel Farage’s party has started spending its £72mn war chest as it fights falling poll numbers",
       "publishedAt": "2026-12-13T05:00:09.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "法拉奇领导的英国改革党在民调下滑之际，开始动用7200万英镑资金储备展开媒体攻势，手段包括寄送圣诞贺卡和发布YouTube视频。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2621,18 +2616,16 @@
       "excerpt": "The UK, Germany and Italy will have their own venues at World Economic Forum after the US dominated this year’s event",
       "publishedAt": "2026-12-13T05:00:09.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "在英国、德国和意大利将设立各自场馆的背景下，欧洲正争取在达沃斯世界经济论坛上扩大存在感，以抗衡美国今年在该论坛的主导地位。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
-      "title": "Defence deals hit record as race for modern battlefield tech heats up",
+      "title": "Defence deals hit a high as race for modern battlefield tech heats up",
       "url": "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
       "excerpt": "Arms groups and investors deploy cash from booming order books to step up M&A",
       "publishedAt": "2026-12-13T05:00:09.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "随着现代战场技术竞争升温，军工企业和投资者利用激增订单带来的资金加大并购，国防交易规模创下纪录。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2641,8 +2634,7 @@
       "excerpt": "Jump in affordable Chinese offerings and rising EV popularity trigger a price war on combustion engine vehicles",
       "publishedAt": "2026-12-13T05:00:09.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "在英国市场份额争夺中，汽油车折扣力度超过电动车。廉价中国车型涌入以及电动车人气上升，引发燃油车价格战。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2651,8 +2643,7 @@
       "excerpt": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK",
       "publishedAt": "2026-12-13T05:00:09.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "人工智能热潮推动电脑价格创纪录上涨，美国、欧元区、加拿大和英国的电脑价格涨幅超过整体通胀率的两倍。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2661,8 +2652,7 @@
       "excerpt": "Brands including Gucci and Louis Vuitton are struggling as ostentatious displays of wealth go out of fashion",
       "publishedAt": "2026-12-13T05:00:09.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "随着炫耀财富不再流行，古驰、路易威登等欧洲奢侈品牌在中国市场陷入困境。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2810,6 +2800,15 @@
     },
     {
       "sourceId": "bbc-business",
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "publishedAt": "2026-12-13T00:27:57.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
@@ -2846,19 +2845,19 @@
     },
     {
       "sourceId": "bbc-business",
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "publishedAt": "2026-12-11T13:47:05.000Z",
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "publishedAt": "2026-12-11T00:02:31.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
     {
       "sourceId": "bbc-business",
-      "title": "Why packaging is becoming collectable",
-      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "publishedAt": "2026-12-11T00:02:31.000Z",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "publishedAt": "2026-12-11T13:47:05.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3039,15 +3038,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
       "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
       "publishedAt": "2026-12-09T21:05:59.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-      "publishedAt": "2026-12-09T14:44:10.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -3593,7 +3583,7 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
       "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
       "excerpt": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
       "publishedAt": "2026-12-13T00:27:57.000Z",
@@ -3608,7 +3598,7 @@
       "publishedAt": "2026-12-13T06:34:05.000Z",
       "category": "politics",
       "source": "BBC World",
-      "summary": "塞尔维亚一家工厂发生多起爆炸，造成11人死亡、数百人受伤；当局尚未排除破坏活动引发爆炸的可能性。"
+      "summary": "塞尔维亚一家工厂发生多起爆炸，造成11人死亡、数百人受伤，当局尚未排除人为破坏引发爆炸的可能性。"
     },
     {
       "sourceId": "bbc-world",
@@ -3762,7 +3752,7 @@
       "publishedAt": "2026-12-13T07:34:29.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "summary": "悉尼电子音乐节Epik现场虽设有药丸检测服务，仍发生两名男子死亡、三名年轻人送医事件；新南威尔士州减害倡导者呼吁提供全年毒品检测服务，并警告高温与新型危险毒品风险。"
+      "summary": "悉尼Epik电子音乐节上两名男子死亡，另有3名年轻人住院，现场设有药物检测服务。减少伤害倡导者呼吁新南威尔士州提供全年药物检测，并警告高温与危险新型毒品风险。"
     },
     {
       "sourceId": "guardian-world",
@@ -3772,7 +3762,7 @@
       "publishedAt": "2026-12-13T06:43:25.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "summary": "受网络攻击余波影响，澳大利亚Woolworths部分门店周末货架空空，公司警告圣诞节前生鲜供应将出现缺口；昆士兰东南部、阿德莱德和墨尔本内城区受影响最重。"
+      "summary": "澳大利亚Woolworths警告网络攻击余波导致圣诞节前生鲜供应出现缺口，昆士兰东南部、阿德莱德和墨尔本内城供应中断最严重，部分门店周末出现空货架。"
     },
     {
       "sourceId": "guardian-world",
@@ -3781,8 +3771,7 @@
       "excerpt": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – all of them just walki",
       "publishedAt": "2026-12-13T05:28:50.000Z",
       "category": "politics",
-      "source": "The Guardian",
-      "summary": "西澳大利亚偏远小镇Denham居民常见鸸鹋出没，但一只鸸鹋父亲带着数十只幼鸟过马路的场景格外罕见，凸显其繁重的育雏责任。"
+      "source": "The Guardian"
     },
     {
       "sourceId": "guardian-world",
@@ -3809,8 +3798,7 @@
       "excerpt": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first",
       "publishedAt": "2026-12-13T06:00:05.000Z",
       "category": "politics",
-      "source": "The Guardian",
-      "summary": "欧盟计划打造「主权」卫星通信服务，以对标马斯克的Starlink，提供移动通信和军事通信；布鲁塞尔面临多项障碍，此前已有工程师通过卫星用普通智能手机完成首次视频通话。"
+      "source": "The Guardian"
     },
     {
       "sourceId": "guardian-world",
@@ -4027,7 +4015,7 @@
       "publishedAt": "2026-12-13T07:06:34.000Z",
       "category": "politics",
       "source": "NYT World",
-      "summary": "15岁的Chaya Dadon在澳大利亚邦迪恐怖袭击中冒着枪林弹雨救出幼童，事发一年后她仍在消化这段经历，处于恢复与重新适应阶段。"
+      "summary": "澳大利亚邦迪恐怖袭击中，15岁的Chaya Dadon在枪林弹雨中奔跑救助幼童，如今一年过去，她仍在消化这段经历并逐步康复。"
     },
     {
       "sourceId": "nyt-world",
@@ -4037,7 +4025,7 @@
       "publishedAt": "2026-12-13T07:05:42.000Z",
       "category": "politics",
       "source": "NYT World",
-      "summary": "邦迪大规模枪击案一周年之际，澳大利亚推动国家团结的努力进展有限；此前许多人期望国家在惨案后更加统一，但相关进程仍在推进中。"
+      "summary": "邦迪大规模枪击案一周年之际，许多人曾期望澳大利亚在惨案后更加团结，但相关努力迄今仍进展有限。"
     },
     {
       "sourceId": "nyt-world",
@@ -4257,6 +4245,56 @@
     },
     {
       "sourceId": "dw-chinese",
+      "title": "最高五万欧元：大众以高额遣散费鼓励员工离职",
+      "url": "https://www.dw.com/zh/最高五万欧元：大众以高额遣散费鼓励员工离职/a-80202984?maca=chi-rss-chi-all-1127-rdf",
+      "excerpt": "德国汽车工业的危机也是一场就业危机。电动汽车不像内燃机汽车那样，需要那么多员工。大众如今也通过遣散费吸引员工结束工作合同。",
+      "publishedAt": "2026-12-13T07:56:00.000Z",
+      "category": "politics",
+      "source": "DW 中文",
+      "summary": "德国大众汽车以最高5万欧元遣散费鼓励员工自愿离职，以应对电动汽车转型带来的用工减少。此举反映德国汽车工业危机已演变为就业危机。"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "DeepSeek冲刺科创板 估值目标2500亿美元",
+      "url": "https://www.dw.com/zh/deepseek冲刺科创板-估值目标2500亿美元/a-80191197?maca=chi-rss-chi-all-1127-rdf",
+      "excerpt": "知情人士称，DeepSeek在IPO中寻求约2500亿美元估值，接近10月融资时的三倍，并计划明年2月6日前递交科创板上市申请，有望2027年年中前后上市。这家公司同时面临美国芯片出口管制、打击“蒸馏”等压力。",
+      "publishedAt": "2026-12-13T07:55:00.000Z",
+      "category": "politics",
+      "source": "DW 中文",
+      "summary": "DeepSeek据称在科创板IPO中寻求约2500亿美元估值，接近10月融资时的三倍，并计划明年2月6日前递交上市申请，有望2027年中前后上市，同时面临美国芯片出口管制等压力。"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德国汉堡火车站天花板遭鸽粪压坏",
+      "url": "https://www.dw.com/zh/德国汉堡火车站天花板遭鸽粪压坏/a-80200234?maca=chi-rss-chi-all-1127-rdf",
+      "excerpt": "德国汉堡中央火车站刚迎来启用120周年，却遭遇一场意想不到的鸽粪危机。数十年来堆积的鸽粪竟让车站天花板面临坍塌风险。如何在兼顾动物保护的同时有效控制鸽群数量，也是德国许多城市面临的难题。",
+      "publishedAt": "2026-12-13T07:55:00.000Z",
+      "category": "politics",
+      "source": "DW 中文",
+      "summary": "德国汉堡中央火车站启用120周年之际，数十年堆积的鸽粪使天花板面临坍塌风险，如何在动物保护与鸽群数量控制之间取得平衡成为德国多座城市的难题。"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德国器官捐赠制度大转弯 没有说“不”就默认同意捐赠",
+      "url": "https://www.dw.com/zh/德国器官捐赠制度大转弯-没有说-不-就默认同意捐赠/a-80190579?maca=chi-rss-chi-all-1127-rdf",
+      "excerpt": "德国联邦议院通过器官捐赠推定同意制，未来除非生前明确反对，所有公民将默认视为潜在捐赠者，新制预计2030年上路。医界普遍欢迎，但患者权益团体批评新制以沉默代替同意，侵害自主权。",
+      "publishedAt": "2026-12-13T07:54:00.000Z",
+      "category": "politics",
+      "source": "DW 中文",
+      "summary": "德国联邦议院通过器官捐赠推定同意制，未来公民若未生前明确反对，将默认视为潜在捐赠者，新制预计2030年上路。医界普遍欢迎，患者权益团体则批评该制以沉默代替同意。"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "中朝靠拢 普京会失去平壤后援吗？",
+      "url": "https://www.dw.com/zh/中朝靠拢-普京会失去平壤后援吗？/a-80203204?maca=chi-rss-chi-all-1127-rdf",
+      "excerpt": "朝鲜领导人金正恩北京之行后，就有了莫斯科已经同平壤彻底闹翻的传言，这种说法显然言过其实，但俄乌战局的变化已经使俄朝联盟失去部分吸引力，却是不争的事实。一旦乌克兰冲突结束，俄朝关系会彻底破裂吗？",
+      "publishedAt": "2026-12-13T07:54:00.000Z",
+      "category": "politics",
+      "source": "DW 中文",
+      "summary": "金正恩北京之行后出现俄朝闹翻的传言，虽然言过其实，但俄乌战局变化确实使俄朝联盟失去部分吸引力，一旦乌克兰冲突结束，俄朝关系走向仍存疑问。"
+    },
+    {
+      "sourceId": "dw-chinese",
       "title": "长平观察：习近平会和特朗普聊梁杰财案吗？",
       "url": "https://www.dw.com/zh/长平观察：习近平会和特朗普聊梁杰财案吗？/a-80209069?maca=chi-rss-chi-all-1127-rdf",
       "excerpt": "华人厨师梁杰财在纽约地铁遇袭身亡。特朗普称为此给习近平打了电话，中方不予确认；他骂少年嫌疑人是“禽兽”，北京则操弄此类案件的舆论宣传。时事评论作家长平指出，两种反应都是对移民尊严的又一次冒犯，同在纽约遇害的按摩女工黄少玲则几乎无人提起。",
@@ -4473,55 +4511,10 @@
     },
     {
       "sourceId": "dw-chinese",
-      "title": "“生存还是死亡？ ”德国汽车行业面临“生死选择”",
-      "url": "https://www.dw.com/zh/生存还是死亡？-德国汽车行业面临-生死选择/a-80152214?maca=chi-rss-chi-all-1127-rdf",
-      "excerpt": "咨询公司安永（EY）的一项分析显示，德国汽车制造商正进一步落后于国际同行。且在本次分析所涵盖的国家中，德国是唯一一个出现营收下滑的汽车制造国。",
-      "publishedAt": "2026-12-06T10:17:00.000Z",
-      "category": "politics",
-      "source": "DW 中文"
-    },
-    {
-      "sourceId": "dw-chinese",
       "title": "墙外文摘：“以经促统”为什么失灵了？",
       "url": "https://www.dw.com/zh/墙外文摘：-以经促统-为什么失灵了？/a-80151861?maca=chi-rss-chi-all-1127-rdf",
       "excerpt": "台湾九合一选举后，国民党守住双北，却丢掉台中、彰化、云林等六个县市。有评论指出，北京透过国共高层会晤牵动台湾选情的传统剧本已彻底失灵，甚至引发反噬；更实际的损失在基层——它过去二十年在浊水溪以南赖以运作的地方协力网络，已经难以为继。",
       "publishedAt": "2026-12-06T09:05:00.000Z",
-      "category": "politics",
-      "source": "DW 中文"
-    },
-    {
-      "sourceId": "dw-chinese",
-      "title": "特朗普力挺化石能源 美国绿色电力却逆势大涨",
-      "url": "https://www.dw.com/zh/特朗普力挺化石能源-美国绿色电力却逆势大涨/a-80120709?maca=chi-rss-chi-all-1127-rdf",
-      "excerpt": "特朗普大力扶持化石燃料、削减对风能和太阳能的支持，但美国今年创纪录的新增发电装机中，约93%来自可再生能源。税收抵免到期前的抢建潮、人工智能数据中心的用电需求和伊朗冲突引发的石油危机，共同推高了这股热潮。不过分析人士警告，化石能源可能卷土重来。",
-      "publishedAt": "2026-12-06T07:59:00.000Z",
-      "category": "politics",
-      "source": "DW 中文"
-    },
-    {
-      "sourceId": "dw-chinese",
-      "title": "德语媒体：习近平让高层人人自危",
-      "url": "https://www.dw.com/zh/德语媒体：习近平让高层人人自危/a-80143868?maca=chi-rss-chi-all-1127-rdf",
-      "excerpt": "《时代报》评论认为，通过罢免上海市委书记陈吉宁，习近平向党内发出了一个明确信号，政治忠诚已经成了决定官员去留的关键。《经济周刊》报道称，截至今年十月，中国电动车品牌比亚迪在德销量同比增长了190%，销量已同特斯拉持平。",
-      "publishedAt": "2026-12-04T14:56:00.000Z",
-      "category": "politics",
-      "source": "DW 中文"
-    },
-    {
-      "sourceId": "dw-chinese",
-      "title": "长平观察： “老大哥”在香港睁开一万只眼睛",
-      "url": "https://www.dw.com/zh/长平观察：-老大哥-在香港睁开一万只眼睛/a-80138728?maca=chi-rss-chi-all-1127-rdf",
-      "excerpt": "香港警方最近在“锐眼”监控网络上启用AI人脸识别，镜头已逾万个，警方称这是对“良好市民”的保障。时事评论作家长平指出，同一套技术早已在新疆用来给维吾尔人分类和“告警”。英国的人脸识别可以被法院叫停，香港没有这样的刹车。",
-      "publishedAt": "2026-12-04T10:50:00.000Z",
-      "category": "politics",
-      "source": "DW 中文"
-    },
-    {
-      "sourceId": "dw-chinese",
-      "title": "黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲",
-      "url": "https://www.dw.com/zh/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713?maca=chi-rss-chi-all-1127-rdf",
-      "excerpt": "輝達執行長黃仁勳3日出席美國參議院公開聽證會，首度公開承認與Alice Huang的婚外情，同時面對兩黨議員的嚴厲質詢。黃仁勳承認部分搭載輝達晶片的電腦可能遭走私到中國，但否認直接向可能轉運晶片至中國的客戶出售受管制產品。",
-      "publishedAt": "2026-12-04T07:05:00.000Z",
       "category": "politics",
       "source": "DW 中文"
     },
@@ -4533,7 +4526,7 @@
       "publishedAt": "2026-12-13T06:59:45.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "summary": "印度一只出逃老虎在历时八天的搜寻后被捕，救援人员动用无人机、大象和活诱饵追踪，最终用麻醉枪将其制服。"
+      "summary": "印度一头出逃老虎在历时八天的搜寻后被捕获，救援人员使用无人机、大象和活饵追踪，最终用麻醉枪将其制服。"
     },
     {
       "sourceId": "aljazeera",
@@ -4543,7 +4536,7 @@
       "publishedAt": "2026-12-13T06:34:03.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "summary": "美国参议员James Lankford因展示一枚装饰成圣诞风格的500磅炸弹外壳而引发批评。"
+      "summary": "美国参议员James Lankford因展示一枚装饰成圣诞风格的500磅炸弹外壳而遭到批评。"
     },
     {
       "sourceId": "aljazeera",
@@ -4553,7 +4546,7 @@
       "publishedAt": "2026-12-13T06:28:21.000Z",
       "category": "politics",
       "source": "Al Jazeera",
-      "summary": "半岛电视台评论文章分析胡塞武装的意识形态，认为其思想体系揭示了该组织在也门战争中的最终目标。"
+      "summary": "一篇评论文章分析胡塞武装的意识形态，认为其理念揭示了该组织在也门战争中的最终目标。"
     },
     {
       "sourceId": "aljazeera",
@@ -4562,8 +4555,7 @@
       "excerpt": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
       "publishedAt": "2026-12-13T06:25:30.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "真主党支持者在黎巴嫩连续第12天举行抗议，并与安全部队发生冲突。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4572,8 +4564,7 @@
       "excerpt": "It is now clear that whatever concessions Palestinians make they will not be allowed access to power in Israel.",
       "publishedAt": "2026-12-13T06:24:40.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "半岛电视台评论文章称，以色列新政府坐实了对巴勒斯坦公民的排斥；文章认为无论巴勒斯坦人作出何种让步，都不会被允许在以色列获得权力。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4582,8 +4573,7 @@
       "excerpt": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
       "publishedAt": "2026-12-13T06:06:10.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "美国驻以色列大使Mike Huckabee称，在以色列占领的约旦河西岸，巴勒斯坦人制造的暴力多于以色列人。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4592,8 +4582,7 @@
       "excerpt": "A decade after a deadline to replace unsafe schools, children in poor communities remain at risk.",
       "publishedAt": "2026-12-13T05:51:02.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "南非更换不安全校舍的期限已过十年，贫困社区的学生仍在石棉屋顶下上课，持续面临健康风险。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4602,8 +4591,7 @@
       "excerpt": "Protesters in Italy are demanding PM Giorgia Meloni’s government resign over high cost of living and stagnant wages.",
       "publishedAt": "2026-12-13T05:32:43.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "意大利抗议者要求总理梅洛尼政府因生活成本高企和工资停滞而辞职。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -5027,6 +5015,402 @@
       "publishedAt": "2026-12-09T23:43:00.000Z",
       "category": "politics",
       "source": "The Diplomat"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "中国电影票房暴跌 影院推冥想颂钵自救",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10147550",
+      "excerpt": "中国电影市场极度低迷，电影院推出观看电竞比赛、冥想颂钵等业务，力图自救。 据《明报》报道，截至12月中旬，中国电影今年总票房约327亿元（人民币，下同，约63亿新元），与去年全年的518亿元相比，缺口高达约190亿元，仅靠《复仇者联盟5》一部电影难以填补。 其中，11月票房仅7.16亿元，较去年同期的35.52亿元暴跌近80%，创下2010年以来、除疫情时期以外的单月最低水平。业内人士称，影片减少、佳作欠奉、AI短剧蚕食市场等，均为票房下滑原因。 曾出品《爱情神话》的麦特文化创办人陈励志发布长文，宣布暂停支持投资新导演作品，“先要争取活下去”。他指，目前获取公映许可证的等待期偏长，影片宣传周期",
+      "publishedAt": "2026-12-13T07:05:50.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "李嘉诚次子李泽楷携金发女伴赴霍启山结婚酒会",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10147419",
+      "excerpt": "香港首富李嘉诚的次子李泽楷星期六（12月12日）携一名金发女伴，出席已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山的结婚酒会。 综合网媒“香港01”和星岛头条报道，霍启山星期六与演员娜然在香港君悦酒店举行结婚酒会，多名政商界名流到场道贺，其中包括现年60岁的李泽楷。 现场画面显示，李泽楷身穿浅灰色格纹西装外套，搭配白色衬衫及卡其色长裤，抵达酒店时笑容满面，并主动向在场记者挥手致意。 与李泽楷同行的金发女伴据报年约20多岁，身材高挑，身穿黑色连身短裙，外搭深灰色西装外套。 两人在君悦酒店门前下车后，一前一后步入酒店大堂，未见牵手或其他亲密互动。 目前尚不清楚这名女子的身份、国籍，以及她与李",
+      "publishedAt": "2026-12-13T06:31:13.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "国民党举办Threads支持者线下聚会",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10147340",
+      "excerpt": "社交媒体Threads在台湾“九合一”选举中成为重要影响因素，为夺回“制空权”，国民党选后大举进军Threads，并举办支持者线下聚会。 据联合新闻网报道，国民党青年团星期六（12月12日）下午于中央党部举办台北首场“原来你也是国民党？”Threads支持者线下聚会。 活动吸引逾90位来自各大学校系与不同专业领域的年轻世代报名参与，其中包含海外留学生及政治自媒体经营者，不少青年是首次踏入国民党中央党部。 活动由国民党青年团总团长暨指定中常委徐致远主持，青发会主委连胜武、青年部主任李昶志也到场。 徐致远说，尽管与会青年各自立场与路线主张不尽相同，但一致期盼国民党能确立稳定的核心论述，加速党内世代",
+      "publishedAt": "2026-12-13T06:09:29.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "据报宗馥莉拟布局“哈兜兜”等新品牌",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10147288",
+      "excerpt": "中国饮料巨头娃哈哈集团创始人宗庆后之女宗馥莉担任总裁的宏胜饮料集团，据报正加快自有品牌布局，计划使用“哈兜兜”“呦yo快线”等新商标。 第一财经星期六（12月12日）报道，宏胜上星期四（10日）至星期六在浙江杭州召开年度总结大会。报道引述知情者说，宏胜在会上提出2027年销售目标为300多亿元人民币（约58亿新元），并同步38个现代渠道新品的推进进度，宏胜计划使用“哈兜兜”“呦yo快线”等商标。 中国商标网信息显示，上述两个商标均于去年10月获准注册。其中，“哈兜兜”的申请人为宗馥莉全资持有的杭州宏振投资有限公司，“呦yo快线”的申请人为宏胜。 宏胜与杭州娃哈哈集团有限公司（简称娃哈哈）之间有",
+      "publishedAt": "2026-12-13T06:03:07.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "中国举行南京大屠杀公祭 刘国中警告日本军国主义死灰复燃",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10147247",
+      "excerpt": "中国举行南京大屠杀死难者国家公祭仪式，中共政治局委员、国务院副总理刘国中在讲话中强调，要坚持正确二战史观，绝不允许日本军国主义死灰复燃，坚决防止和遏制新型军国主义。 星期日（12月13日）是中国第13个南京大屠杀死难者国家公祭日。综合新华社、香港电台等报道，中共中央、国务院星期日上午在侵华日军南京大屠杀遇难同胞纪念馆集会广场，举行2026年南京大屠杀死难者国家公祭仪式。 刘国中说，今天的集会表达中国人民坚定不移走和平发展道路的崇高愿望，并强调要更加坚定地推进中国式现代化，更加坚定地维护二战胜利成果，更加坚定地推动构建人类命运共同体。 刘国中也提到，“日本军国主义余毒未清、潜滋暗长”，右翼势力极",
+      "publishedAt": "2026-12-13T05:44:44.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "中国国家电网通报撞题事件：尽快组织电工类重考",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146924",
+      "excerpt": "对于网传“某教育培训机构题库试题与国家电网招聘考试试题部分重合”，中国国家电网回应称，已报案，并将尽快重新组织电工类考试。 国家电网星期六（12月12日）发布情况通报称，公司高度重视这一事件，对违反考试公平现象零容忍，立即组织开展核查，在发现2027年第一批招聘考试中的电工类本科专业试卷部分试题与网传题库试题存在相似情况后，立即向公安机关报案。 国家电网称，为严肃招考纪律，维护考试公平，将尽快重新组织电工类本科专业招聘考试，具体安排在国家电网有限公司人力资源招聘平台另行公布。其他九个专业招聘工作按既定程序继续推进。 国家电网称，给广大考生带来不便，深表歉意。 另外，武汉市东湖新技术开发区公安分",
+      "publishedAt": "2026-12-13T05:30:00.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "香港接连发生网安事故 约600企业申请AI保安扫描",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10147091",
+      "excerpt": "香港近期接连发生机构网络安全事故，特区政府推出人工智能（AI）保安扫描计划，截至星期六（12日）已接获约600家企业申请。港府也要求各政策局和部门建立加密资产清单，为日后过渡至后量子密码学作准备。 综合香港电台、《信报》等报道，香港创新科技及工业局局长孙东星期天（12月13日）在一个电台节目表示，特区政府已推出十多项措施应对，其中“社区AI保安扫描计划”已接获约600家企业申请。 孙东说，管理香港地区域名的香港互联网注册管理有限公司，未来一两星期将推出新计划，当检测到有黑客已锁定目标，系统将及早发出预警通知相关的企业。 他指出，特区政府系统目前仍然安全可控，但AI发展迅速，过去一段时间已攻破很",
+      "publishedAt": "2026-12-13T04:37:19.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "英语四级考翻译中国传统文化用语 考生大呼吃力",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146794",
+      "excerpt": "今年的中国英语四级考试中，出现许多需要翻译的中国传统文化特色用语，令不少考生大呼吃力。 据荆楚网报道，中国大学英语四级考试（CET-4）星期六（12月12日）结束后，“四级翻译”迅速登上社交平台热搜榜。 有考生回忆，今年翻译题涉及多个具浓厚中国本土文化色彩的题目，包括“月老牵红线”、介绍中国算盘等，以及“一方有难，八方支援”。作文题目也涉及“三百六十行，行行出状元”“三个臭皮匠顶个诸葛亮”等俗语。 令人啼笑皆非的是，有考生干脆将“红线”译作“red things”。至于“一方有难，八方支援”，更有人译成“one people in danger, eight people is coming”",
+      "publishedAt": "2026-12-13T04:25:00.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "日中韩文化部长会议重启无期 城市间交流仍持续",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10147032",
+      "excerpt": "日中韩文化部长会议自2024年后中断至今，重启时间仍不明朗。日媒引述日本文化厅相关人士称，围绕会议的讨论目前处于冻结状态。与此同时，三国城市间的文化交流项目仍在继续。 日本共同社消息，日本首相高市早苗去年发表“台湾有事论”致日中关系恶化背景下，原定去年11月在澳门特区举行的日中韩文化部长会议至今仍未召开。 三国文化部长会议2007年首次在中国召开，最近一次是2024年9月在日本京都市举行的第15次会议，日中韩会上签署加强未来文化交流的《2024京都宣言》。 新华社介绍，中日韩文化部长会议是三国重要的政府间协商机制，由三国轮值举办，是三国密切文化交流、推动务实合作的重要平台。 第16次三国文化部",
+      "publishedAt": "2026-12-13T04:09:45.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "霍英东孙子大婚 李家超梁振英林郑月娥等人到贺",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146998",
+      "excerpt": "已故香港爱国商人霍英东的孙子、霍英东集团副主席霍启山星期六（12月12日）在香港举行结婚酒会，香港现任特首李家超及三名前特首曾荫权、梁振英和林郑月娥均到场道贺，全国政协副主席、澳门前特首何厚铧也出席酒会。 综合网媒“香港01”、中通社、无线新闻等报道，霍启山星期六与演员娜然在香港沙宣道霍家大宅举行婚礼，随后在香港君悦酒店举行结婚酒会。 婚礼采用中西合璧的仪式，霍启山与娜然在香港特区政府前律政司司长梁爱诗的见证下，签署婚书及交换结婚戒指。 当天下午举行的结婚酒会有逾800名嘉宾出席，云集政商界及娱乐圈人士。除了港澳现任及前任特首，出席酒会的嘉宾还包括香港立法会主席李慧琼、澳门“赌王”何鸿燊之女何",
+      "publishedAt": "2026-12-13T04:05:36.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "中国驻朝鲜大使赴上甘岭附近祭扫志愿军烈士陵园",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146810",
+      "excerpt": "中国驻朝鲜大使王亚军率使馆部分外交官等人赴紧邻上甘岭的九峰里中国人民志愿军烈士陵园祭扫，并称此次祭扫旨在传承伟大抗美援朝精神，弘扬中朝传统友谊。 据新华社报道，王亚军上星期四（12月10日）率使馆部分外交官及中国驻朝鲜志愿军烈士褒扬代表处人员、在朝记者赴朝鲜江原道金化郡，祭扫紧邻上甘岭的九峰里中国人民志愿军烈士陵园。 王亚军一行向志愿军烈士纪念碑敬献花篮，并鞠躬默哀。 王亚军说，九峰里中国人民志愿军烈士陵园是朝鲜境内安葬志愿军烈士最多的陵园，此次祭扫旨在传承伟大抗美援朝精神，弘扬中朝传统友谊。 王亚军表示，中国愿同朝鲜一道，继续落实好两党两国最高领导人达成的重要共识，进一步保护好、管理好志愿军",
+      "publishedAt": "2026-12-13T03:01:21.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "中国电影《狂徒末路》涉伪造公章调用警力 将被追责",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146775",
+      "excerpt": "中国法治教育题材电影《狂徒末路》涉伪造公章，冒名发出虚假文件违规调用警力，将被中国公安部追究法律责任。 综合《南方都市报》《新京报》旗下“政事儿”等报道，中国公安部新闻传媒中心星期六（12月12日） 发布声明，指剧组冒用中心名义，持《关于商请支持电影〈狂徒末路〉拍摄工作的函》违规调用警力，严重损害中心声誉。 声明称，经查上述函件为虚假文件，公章也属伪造。中国公安部传媒中心从未制作、签发该文件，也不是这部影片的指导单位，从未参与任何摄制工作。 中国公安部称，任何单位或个人以中心名义、使用上述或类似文件开展的活动，均属冒用，与中心无关。鉴于造成的不良影响，中心将依法追究剧组的法律责任。 公开信息显",
+      "publishedAt": "2026-12-13T02:49:24.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "习近平离京赴美出席G20峰会 蔡奇王毅何立峰等人陪同",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146719",
+      "excerpt": "中国国家主席习近平星期天（12月13日）乘专机离开北京，赴美国出席二十国集团（G20）峰会。陪同习近平出访的人员包括中共政治局常委、中央办公厅主任蔡奇等人。 据央视新闻报道，习近平星期天上午乘专机离开北京，赴迈阿密出席二十国集团领导人第二十一次峰会。 除了蔡奇，陪同习近平出访的还有中国外长王毅，中国副总理何立峰等。",
+      "publishedAt": "2026-12-13T02:36:00.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "郑丽文：国民党不能再和稀泥 不能败选后就怀忧丧志",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146659",
+      "excerpt": "台湾在野国民党在“九合一”地方选举中失利后，党主席郑丽文呼吁党内加强团结，并强调国民党不能再和稀泥，“不能赢了就岁月静好，也不能输了以后就怀忧丧志”。 综合《联合报》和TVBS新闻网报道，郑丽文星期六（12月12日）到基隆参加选务检讨会议，以及基隆市长谢国樑成功连任的感恩茶会。 郑丽文致词时说，基隆此次受到“洋流”外溢效应的冲击，好不容易才稳住选情。她认为，败选一定要检讨，胜选也一定要检讨，未来才能汲取教训，避免重蹈覆辙。 “洋流”指的是以民进党籍台北市长候选人沈伯洋名字中的“洋”字命名的助选热潮。 郑丽文称，地方辅选团队将选举过程中遇到的问题一一提出，她也记下了十大要点。 郑丽文说：“国民党",
+      "publishedAt": "2026-12-13T02:18:07.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "小米SU7辅助驾驶变道撞货车 车主质疑责任认定",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146632",
+      "excerpt": "中国小米SU7电动车开启辅助驾驶时，突然在道路实线段变道，与大货车发生碰撞。车主质疑车辆存在重大安全隐患，要求换车或按全损处理，门店则认为事故责任应由驾驶员承担。 江苏广播电视总台旗下荔枝新闻上星期五（12月11日）报道，江苏小米SU7 Max车主赵先生的妻子王女士在驾车回家路上，开启小米HAD辅助驾驶。据称，在道路标识线非常清晰、按中国交规不得变道的实线段， 车辆突然自主发起变道，车尾与旁边大货车的车头发生碰撞，随后车辆横摆被推行数米。 王女士说，碰撞发生前，车辆没有任何接管提醒、方向盘震动或屏幕提示，她全程目视前方，但只有一两秒时间根本来不及反应。 行车记录仪显示，碰撞瞬间HAD指示灯仍亮",
+      "publishedAt": "2026-12-13T02:04:45.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "惠英红等12名港人当选中国文联委员 成龙因年龄因素未连任",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146576",
+      "excerpt": "中国文学艺术界联合会（简称中国文联）第十二次全国代表大会上周在北京闭幕，香港知名艺人惠英红、王祖蓝等12名港人当选中国文联全国委员会委员，上届委员成龙、曾志伟因年龄因素未再连任。 据香港《明报》报道，中国文联第十二次全国代表大会上星期五（12月11日）在北京闭幕，产生200多名中国文联全国委员会委员，其中12人来自香港。 除了惠英红和王祖蓝，当选的港人还包括香港立法会议员霍启刚、全国人大代表马逢国和邝美云、香港美术家协会主席林天行、画家廖井梅、香港演艺学院校长陈颂瑛、无线电视（TVB）行政主席许涛、小提琴家姚珏、跨媒体文化人胡恩威，以及摄影家陈炳忠。 惠英红上星期五在微博发文表示，很荣幸能够参",
+      "publishedAt": "2026-12-13T01:41:36.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "中科院撤下两院士简历",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146491",
+      "excerpt": "截至星期六（12月12日），中国科学院官方网站“全体院士名单”中已查询不到徐红星院士及陈学思院士的信息，其个人简历疑被撤下。 据中科院武汉分院官网，徐红星上月底仍正常出席活动。他于11月18日至20日，以中科院院士、河南省科学院院长身份，出席中科院武汉分院、河南省科学院、焦作市政府等单位主办的科技成果发布对接会活动。 此后不久，河南省科学院官网更新，徐红星不再担任院长一职，由宋克兴出任党委书记、执行院长。 公开履历显示，徐红星1969年5月生，江苏灌云县人，物理学家，长期从事等离激元光子学、分子光谱、纳米光学及纳米光晶片等领域的研究。他于2017年当选中科院院士，2022年12月受聘出任重建重",
+      "publishedAt": "2026-12-13T01:11:09.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "桥水中国基金连续三个月亏损 “全天候”策略面临考验",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146472",
+      "excerpt": "桥水基金（Bridgewater）致投资者的信函显示，旗下专注于中国市场的基金11月连续第三个月录得亏损。股票、黄金及其他资产同步下跌，暴露出其备受效仿的“全天候”投资策略的脆弱性。 据路透社报道，这一挫折意味着，由达利欧（Ray Dalio）创立的桥水基金旗下中国旗舰基金可能首次录得年度亏损，也引发一些投资者质疑：这一投资策略所依据的基本经济假设是否仍然成立。 这也是中国规模最大的外资管理对冲基金面临的一次罕见考验。该基金管理的资产规模近90亿美元（约116.73亿新元），而许多海外投资者在中国市场一直难以扩大业务规模或取得稳定的投资回报。 路透社看到的一份致投资者月度信函显示，桥水中国旗下",
+      "publishedAt": "2026-12-13T01:05:06.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "习特将共进晚宴 美方淡化会晤成果预期",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146428",
+      "excerpt": "白宫称，美国总统特朗普将于星期二（12月15日）在迈阿密举行的二十国集团（G20）峰会结束后，设晚宴款待中国国家主席习近平，但预计届时不会发布重大声明。 据法新社报道，这将是中美元首继11月在中国深圳会晤后，今年第四次会晤。不过，美国官员淡化了双方在缓解贸易紧张局势、人工智能（AI）等议题上取得突破的可能性。 白宫副新闻秘书凯利（Anna Kelly）向记者说：“星期二晚间，总统将设小范围双边晚宴款待中国国家主席习近平，作为对中方上月在深圳设午宴款待总统的回请。” 她说：“两国领导人将继续为两国建立公平、互惠的经济关系定下基调。与深圳会晤一样，我们预计此次会晤不会有任何消息宣布。” 美国官员说",
+      "publishedAt": "2026-12-13T00:36:14.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "中德举行高级军官安全政策研讨班",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10146333",
+      "excerpt": "第17期中德高级军官安全政策研讨班12月7日至12日在德国举行。 据中国国防部网站，双方就国家安全与国防政策、军队建设发展、地区形势与热点问题、双边军事关系等研讨交流。 中德双方表示，将持续加强军事互信，推进防务领域务实合作。",
+      "publishedAt": "2026-12-12T23:33:00.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "“中国好莱坞”横店逆风求变 AI冲击下影视业何去何从？",
+      "url": "https://www.zaobao.com.sg/news/china/story20261213-10083380",
+      "excerpt": "“其实大家心里都有落差，我当时也有，本来是一个演员，现在要扮小丑逗大家笑，但我慢慢习惯了，也爱上了这份工作。” 24岁的山东小伙孙会鑫毕业于北京联合大学艺术学院表演专业，去年来到有“中国好莱坞”之称的横店找工作，现在是横店影视城众多NPC中的一员。 NPC（non-playable character）原是一个游戏概念，指不由玩家操控、负责推动剧情或与玩家互动的角色。 这一概念近年被引入中国各大景区，由真人演员扮演特定角色与游客即兴互动。西安大唐不夜城的“不倒翁小姐姐”、开封武侠城的“王婆”以及横店影视城的“花花”，已成为景区揽客的招牌。 科班出身的孙会鑫接受《联合早报》采访时说： “快毕业时",
+      "publishedAt": "2026-12-12T21:00:00.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战",
+      "url": "https://www.zaobao.com.sg/news/china/story20261212-10145795",
+      "excerpt": "中美元首迈阿密会晤前夕，两国贸易局势出现缓和迹象，但科技博弈持续加剧。受访学者研判，中美明年可能开打新一轮科技战，不排除两国通过交锋达成新的平衡。 二十国集团（G20）峰会下星期一至星期二（12月14日至15日）在美国佛罗里达州举行，美国总统特朗普与中国国家主席习近平届时将在场边进行今年双方第四次会晤。 特朗普星期四（10日）在白宫预告，美中可能延长明年1月10日到期的贸易休战。美国农业部隔天（11日）证实，中国订购35万1000公吨美国高粱，采购规模为至少11个月来最大，被视为北京在中美元首会晤前释放善意。 不过，美国商务部同天以国家安全为由宣布收紧对关键技术管控，针对与量子计算相关软件、尖",
+      "publishedAt": "2026-12-12T15:54:40.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "白宫：特朗普下周二晚设宴款待习近平",
+      "url": "https://www.zaobao.com.sg/news/china/story20261212-10146044",
+      "excerpt": "美国白宫官员称，总统特朗普将于二十国集团（G20）峰会下周二结束当晚，设宴款待到访的中国国家主席习近平。 据路透社报道，特朗普计划在美东时间星期六（12月12日）到新泽西观看了陆军对海军学院美式足球赛后，转赴佛罗里达迈阿密。 报道引述匿名白宫官员称，特朗普将于星期二（12月15日）晚在承办G20峰会的位于佛罗里达州迈阿密的特朗普国家多拉尔高尔夫球俱乐部（Trump National Doral）主办一场小型的晚宴，以回报习近平11月在特朗普到深圳出席亚太经济合作组织（APEC）峰会期间，设午宴款待。 据报道，两人预计将讨论延长将于明年1月10日届满的中美贸易休战。 上述官员称，“两位领导人将继",
+      "publishedAt": "2026-12-12T15:51:53.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "zaobao-cn",
+      "title": "华为轮值董事长：昇腾今年发货量突破百万",
+      "url": "https://www.zaobao.com.sg/news/china/story20261212-10145892",
+      "excerpt": "中国科技巨企华为轮值董事长徐直军在一场会议上说，昇腾今年发货量突破百万，未来五年有望取得10倍增长。 综合澎湃新闻、观察者网和第一财经等报道，华为官方“心声社区”星期六（12月12日）公布，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。他说，今年公司经营规模有望突破历史最高值，超过万亿元（1万亿人民币约等于2000亿新元），整体好于预期。 徐直军在会上表示，从全球及中国市场来看，算力基础设施是未来十年确定性最大的机会，增长方向就是人工智能（AI）和算力。整个电子产业和半导体产业的增长机会均来自AI需求增长。无论是走向通用人工智能（AGI），还是物理AI，算力都是关键基础。 他",
+      "publishedAt": "2026-12-12T14:52:00.000Z",
+      "category": "politics",
+      "source": "联合早报·中港台即时"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "王兴减持理想超1866万股，黄峥减持拼多多380万股",
+      "url": "https://www.36kr.com/newsflashes/4110235911276296",
+      "excerpt": "根据美国证券交易委员会（SEC）披露的公开文件，近期美团创始人王兴与拼多多创始人黄峥均出现了减持旗下相关股份的动作。根据12月4日至11日披露的多份SEC Form 4文件汇总，王兴通过其控制的持股平台Zijin Global Inc.，在2026年12月1日至10日期间，连续8个交易日卖出了理想汽车A类普通股。在此期间，Zijin Global总计卖出约1866.82万股，套现总金额约1.06亿美元。根据SEC Form 144文件，黄峥关联持股主体Walnut Street Investment, Ltd于12月11日提交拟出售证券通知，计划通过花旗集团全球市场出售95万份拼多多美国存托股",
+      "publishedAt": "2026-12-13T08:00:03.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警",
+      "url": "https://www.36kr.com/newsflashes/4110235513275913",
+      "excerpt": "农业农村部和中国气象局2026年12月13日继续联合发布设施农业雪灾和油菜冻害风险预警：预计12月13-15日，陕西南部、山西南部、山东南部、河南中南部、苏皖中北部、湖北、湖南西北部等地部分地区有大到暴雪，设施农业雪灾风险较高；河南南部、湖北、安徽等地局地有大暴雪，最强降雪时段为14日至15日，设施农业雪灾风险较高。建议提前加固设施大棚，及时清除棚舍积雪，同时做好防风保暖工作。预计12月14-16日，最低气温0°C线将南压至淮河以南至湖北南部、湖南北部、贵州东部一带，江苏南部、安徽南部、湖北中南部、湖南北部、重庆东南部、贵州东部等地晚弱苗油菜、经济林果等冻害风险较高。建议根据苗情提前采取施肥培",
+      "publishedAt": "2026-12-13T07:45:39.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "三星电子李在镕之女入职谷歌担任数据科学家",
+      "url": "https://www.36kr.com/newsflashes/4110233595627012",
+      "excerpt": "据报道，三星电子会长李在镕之女李沅珠于本周初入职，在加州山景城的谷歌总部担任数据科学家。 报道称，她今年夏天从芝加哥大学数据科学专业毕业，此前曾在美国芯片企业高通实习。 谷歌既是三星电子重要的商业伙伴，同时也是竞争对手。三星Galaxy手机搭载谷歌安卓系统，而两家企业分别凭借Galaxy和Pixel系列，在全球智能手机市场展开竞争。",
+      "publishedAt": "2026-12-13T07:30:41.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
+      "url": "https://www.36kr.com/newsflashes/4110235093435911",
+      "excerpt": "英国伦敦大学学院日前发布公报说，该校研究人员领衔的一项研究显示，在判读脑肿瘤磁共振影像时，人工智能（AI）与放射科医生协作，可以结合双方优势，提升判断准确性等方面表现。研究还发现，AI独立预测时，即使判断有误，也会给自己的判断打出很高的分数，表示很有把握。参考医生的判断后，AI对错误预测给出的分数明显降低。医生在获得AI辅助后，判断正确时显得更有把握，在判断错误时则更谨慎。",
+      "publishedAt": "2026-12-13T07:30:13.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "欧英日央行，下周或集体加息",
+      "url": "https://www.36kr.com/newsflashes/4110234161317385",
+      "excerpt": "据彭博社12月13日报道，下周，英国央行、欧洲央行和日本央行预计都将加息，推动通胀重新回到可控水平。报道称，英国央行预计将实施中东冲突爆发以来的第二次加息，欧洲央行则是冲突以来的第三次加息，二者都将在周四（当地时间12月17日）采取行动。市场预计，日本央行将在周五（当地时间12月18日）跟进加息，经济学家预计，该行将把政策利率上调25个基点至1.5%。本周，美联储和加拿大央行相继宣布再次加息。美联储在周三议息会议结束时已经暗示，明年至少还有两次加息。",
+      "publishedAt": "2026-12-13T07:15:14.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "A股多只重要指数样本股迎来调整 将于12月14日实施",
+      "url": "https://www.36kr.com/newsflashes/4110231904749058",
+      "excerpt": "根据深交所此前发布的公告，深交所和深圳证券信息有限公司决定于12月14日对深证成指、创业板指、深证100、创业板50等指数实施样本股定期调整。其中，创业板指更换7只样本，调入太辰光、宏景科技、德福科技、南网数字、联合动力、大普微、三瑞智能；调出神州泰岳、宋城演艺、卫宁健康、长盛轴承、稳健医疗、川宁生物、乖宝宠物。",
+      "publishedAt": "2026-12-13T07:00:57.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "注资60亿元 海南生态软件园重组落地",
+      "url": "https://www.36kr.com/newsflashes/4110232373626624",
+      "excerpt": "据海南自贸港生态软件园消息，海南生态软件园投资控股有限公司投资协议签约仪式暨软件园联席会12日在海南省澄迈县政府举行。澄迈县属国资平台与海南生态软件园集团等完成投资协议签约，注资60亿元，重组成立园区新运营平台，标志着海南生态软件园协议重组工作取得实质进展。海南生态软件园是海南省发展数字经济产业的主要载体和平台，已入园企业超过1.5万家，年营收超过2000亿元，年税收超过100亿元，贡献全省税收总额10%以上。",
+      "publishedAt": "2026-12-13T06:45:28.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
+      "url": "https://www.36kr.com/newsflashes/4110231212082695",
+      "excerpt": "数据于周日公布，按营收统计，三星电子在全球高带宽内存（HBM）市场上与 SK 海力士的差距在第三季度有所缩小。市场调研机构 Counterpoint Research 的数据显示，7 至 9 月，三星电子在全球 HBM 市场份额升至 35%，同比提升 12 个百分点。同期市场龙头 SK 海力士份额由 56% 降至 44%，两家韩国企业之间的份额差距从 33 个百分点收窄至仅 9 个百分点。排名第三的美国厂商美光科技份额维持在 21%。",
+      "publishedAt": "2026-12-13T06:30:10.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "加拿大与印度宣布完成贸易协定谈判",
+      "url": "https://www.36kr.com/newsflashes/4110170102580744",
+      "excerpt": "加拿大总理卡尼与到访的印度总理莫迪12日宣布，两国已完成《全面经济伙伴关系协定》谈判。加总理办公室当天发布新闻公报称，协定全面实施后，双方将取消或削减超过95%贸易商品的关税及非关税壁垒，预计到2030年将使双边贸易额翻一番以上，达到700亿加元（约合486亿美元）。莫迪此次对加拿大多伦多和渥太华的访问是2015年以来印度总理首次对加拿大进行访问。",
+      "publishedAt": "2026-12-13T06:15:04.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
+      "url": "https://www.36kr.com/newsflashes/4110169671173894",
+      "excerpt": "英国伦敦大学学院日前发布公报说，该校研究人员领衔的一项研究显示，在判读脑肿瘤磁共振影像时，人工智能（AI）与放射科医生协作，可以结合双方优势，提升判断准确性等方面表现。研究还发现，AI独立预测时，即使判断有误，也会给自己的判断打出很高的分数，表示很有把握。参考医生的判断后，AI对错误预测给出的分数明显降低。医生在获得AI辅助后，判断正确时显得更有把握，在判断错误时则更谨慎。",
+      "publishedAt": "2026-12-13T06:00:39.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "IDC：2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+      "url": "https://www.36kr.com/newsflashes/4110247800424198",
+      "excerpt": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追觅扫地机通过持续的技术创新，逐步扩大欧洲市场份额，并在高端价格段建立优势。",
+      "publishedAt": "2026-12-13T06:00:16.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "中国—印尼人工智能应用合作中心启动",
+      "url": "https://www.36kr.com/newsflashes/4110168638293761",
+      "excerpt": "12月9日，中国—印尼人工智能应用合作中心启动仪式暨生态伙伴会在印度尼西亚雅加达举行。该中心将重点发挥项目合作、产品展示、需求对接、人才培养等功能，推动中国人工智能技术、产品和解决方案与印度尼西亚本地应用场景深度结合。现场还举行了合作签约仪式。中国—东盟信息港股份有限公司、智元创新（上海）科技股份有限公司、印度尼西亚登卡·普拉塔玛有限公司、深圳感音科技有限公司等围绕展示中心重点合作进行签约；中国东信与印度尼西亚维瑞哈布斯·努桑塔拉智能有限公司、印度尼西亚艾孚、中国自变量机器人科技（深圳）有限公司等企业围绕业务合作进行签约。",
+      "publishedAt": "2026-12-13T05:45:33.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "2026年全国国土空间规划年会在武汉举办",
+      "url": "https://www.36kr.com/newsflashes/4110147508241925",
+      "excerpt": "12月12日，2026年中国土地学会全国国土空间规划年会在湖北武汉开幕，主题为“加强规划技术和土地政策融合创新 塑造内涵式发展的新动能新优势”。自然资源部副部长、中国土地学会理事长庄少勤，湖北省委常委、武汉市委书记孙志洋，湖北省副省长胡亚波出席。中国工程院院士吴志强、陈军、王坚等11位专家作主旨报告。 年会提出，“十五五”开局之年，“多规合一”和“两统一”的融合优势加快释放，支撑高质量发展的主体功能区战略深入实施，国土空间格局和人居环境不断优化，覆盖全域全周期全链条的规划实施体系基本建立，规划行业探索跨界跨领域转型取得新进展。随着国土空间规划“一张图”平台化、调查监测评估“一体化”初步实现，规",
+      "publishedAt": "2026-12-13T05:30:06.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "湖北：前11个月进出口值超8000亿元",
+      "url": "https://www.36kr.com/newsflashes/4110144276039175",
+      "excerpt": "从武汉海关获悉，今年前11个月，湖北省进出口总值8021.2亿元，同比增长6.5%。高技术产品出口保持快速增长，“含新量”攀升。据海关统计，前11个月，全省出口高技术产品2099.9亿元，增长107.3%，占同期全省出口总值近四成。其中，集成电路、光纤光缆、印刷电路分别出口899.3亿元、135.2亿元、119.3亿元，分别增长274.2%、207.6%、72.7%。同期，手机、平板电脑等消费电子产品分别出口279.7亿元、67.6亿元，分别增长17.9%、15.5%。",
+      "publishedAt": "2026-12-13T05:15:48.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "严重干旱叠加持续高温 突尼斯橄榄油预期产量大跌",
+      "url": "https://www.36kr.com/newsflashes/4110143626725129",
+      "excerpt": "受严重干旱和异常高温天气冲击，全球第二大橄榄油生产国突尼斯的橄榄油产量预计大幅下滑。当地农户生计承压，这项支柱出口产业的外汇创收也面临考验。橄榄油是突尼斯最重要的农产品出口创汇品类。突尼斯国家统计局数据显示，今年前十个月，橄榄油占该国食品出口总额的55%以上。上一产季，突尼斯橄榄油产量约50万吨，出口量超41万吨，出口额创下17.1亿美元的历史新高，是仅次于西班牙的全球第二大橄榄油生产国。",
+      "publishedAt": "2026-12-13T05:00:08.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "“木头姐”再卖英伟达",
+      "url": "https://www.36kr.com/newsflashes/4110143133746690",
+      "excerpt": "在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票，合计套现近700万美元。尽管英伟达股价连续走低，散户投资者却对其大举抄底。据统计，今年11月，英伟达获得散户投资者买入超40亿美元。",
+      "publishedAt": "2026-12-13T04:45:36.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "全国首届，8款脑机接口新产品在津发布",
+      "url": "https://www.36kr.com/newsflashes/4110142548821769",
+      "excerpt": "据天津日报，12月12日，全国首届神经重症脑机接口大会在津召开，来自临床、工程、政策、转化等多领域的力量齐聚一堂，围绕神经重症脑机接口前沿传感与调控、神经重症个性化临床评估与体系建设等课题展开深度交流。会上，8款面向神经重症诊疗的脑机接口产品集中发布，为意识障碍、重症脑损伤、卒中后功能障碍等患者康复救治带来新方案。",
+      "publishedAt": "2026-12-13T04:30:03.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "国家网络与信息安全信息通报中心：TeamViewer远程代码执行高危漏洞预警",
+      "url": "https://www.36kr.com/newsflashes/4110108900640257",
+      "excerpt": "据国家网络与信息安全信息通报中心通报，近日，TeamViewer披露了一项严重安全漏洞（CVE-2026-125690），攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码。TeamViewer远程控制软件在全球部署广泛，常用于远程运维场景，极易成为网络攻击的重点目标。",
+      "publishedAt": "2026-12-13T04:15:50.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "海南省人民医院完成省内首批全侵入式脑机接口植入手术",
+      "url": "https://www.36kr.com/newsflashes/4110108037367300",
+      "excerpt": "12月12日，海南省人民医院成功完成海南省首批两例超百通道全侵入式脑机接口植入手术，标志着海南在脑机接口临床研究与应用领域迈出重要一步，也成为医院推进神经医学中心建设的重要进展。同日，海南省人民医院脑机接口临床示范中心正式揭牌。",
+      "publishedAt": "2026-12-13T04:00:55.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
+    },
+    {
+      "sourceId": "36kr-flashes",
+      "title": "拓展临近空间应用 国产新型太阳能无人机亮相航展",
+      "url": "https://www.36kr.com/newsflashes/4110107559249670",
+      "excerpt": "为期七天的第十六届中国航展今天（13日）进入最后一天，今天也是本届航展第三个公众开放日。在本届中国航展上，我国自主研制的大型临近空间太阳能无人机亮相，无需携带燃油，仅依靠太阳能，就能实现月度级连续飞行，可以为通信保障、对地观测等提供新的技术手段。",
+      "publishedAt": "2026-12-13T03:45:30.000Z",
+      "category": "finance",
+      "source": "36氪快讯"
     }
   ]
 }
